@@ -325,7 +325,7 @@ a:hover { color: var(--teal); }
 .metric-note { font-size: 0.78rem; color: var(--muted); }
 
 /* Sections */
-.section { padding: clamp(3.6rem, 6.5vw, 5.8rem) 0; }
+.section { padding: clamp(3.6rem, 6.5vw, 5.8rem) 0; scroll-margin-top: 76px; }
 .section-alt {
   background: var(--bg-alt);
   border-top: 1px solid var(--rule);
@@ -454,6 +454,38 @@ h2 {
   color: var(--muted);
 }
 .gallery-frame figcaption strong { color: var(--navy); }
+
+/* Foundations (Pre-Netherlands & Early Academic Roots) */
+.foundations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+}
+.foundation-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+}
+.foundation-media { margin: 0; border-bottom: 1px solid var(--rule); background: #ffffff; }
+.foundation-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.foundation-copy { padding: 1.5rem 1.65rem 1.7rem; }
+.foundation-copy h3 {
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  line-height: 1.22;
+  color: var(--navy);
+  margin: 0 0 0.75rem;
+}
+.foundation-copy p { margin: 0 0 0.85rem; font-size: 0.92rem; color: var(--ink); }
+.foundation-copy p:last-child { margin-bottom: 0; color: var(--muted); }
 
 /* Curated Index (3 Calm Columns) */
 .index-grid {
@@ -611,6 +643,7 @@ h2 {
   .hero-grid,
   .story-spread,
   .robotics-header,
+  .foundations-grid,
   .index-grid,
   .faq-wrap,
   .contact-inner {

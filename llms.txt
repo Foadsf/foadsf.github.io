@@ -11,7 +11,7 @@ Full structured dossier: https://foadsf.github.io/llms-full.txt
 - **Co-founder:** [NovoSurface B.V.](https://novosurface.nl/) - precision electrochemical surface treatment and finishing for high-tech metal components
 - **System Lead Engineer:** NTS Development & Engineering (Hengelo & Eindhoven, Netherlands) - Tier-1 supplier to ASML, KLA, and high-tech OEMs
 - **Former Role:** Lead Mechanical Engineer, VDL ETG Technology & Development (2020-2022)
-- **Education:** PhD in Surgical Robotics, University of Twente (Surgical Robotics Lab, Prof. Sarthak Misra); MSc Biomedical Engineering, Amirkabir University of Technology; BSc Mechanical Engineering, Sharif University of Technology; prior research at Eindhoven University of Technology (TU/e)
+- **Education & Early Foundations:** PhD in Surgical Robotics, University of Twente (Surgical Robotics Lab, Prof. Sarthak Misra); Junior Researcher, Eindhoven University of Technology (TU/e, 2012-2014); MSc Biomedical Engineering, Amirkabir University of Technology (2006-2009: tendon-actuated MRI needle-insertion robots, 4 publications, 2 patents, 6+ students); BSc Mechanical Engineering, Sharif University of Technology (2000-2006: ACECR ultralight aircraft, Saipa ABB press robots, and Deble Co. robotic plaster 3D-printing gantry team lead).
 
 ## Signature Verified Achievements
 - **2x Fatigue Life on High-NA EUV Flexures (ASML Technology Conference 2024):** Traced recurring Inconel 718 folded leaf-spring failures on ASML EXE:5000 hardware to wire-EDM recast damage and championed plasma polishing plus Kolsterising (K33).
