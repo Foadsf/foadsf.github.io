@@ -9,8 +9,11 @@ Last Updated: 2026-12-25
 - **Based In:** Apeldoorn, Netherlands (Dutch citizen)
 - **Languages:** English (professional), Dutch (A2), Persian (native)
 - **PhD Institution:** University of Twente (Enschede, Netherlands) - Surgical Robotics Laboratory (Prof. dr. Sarthak Misra). Note: He did NOT obtain his PhD at TU Delft.
+- **Ventures Co-founded:**
+  - **NovoSurface B.V.** (Netherlands) - precision electrochemical surface treatment and finishing for high-tech metal components (https://novosurface.nl/)
+  - **PneuRobotics** (Netherlands) - deep-tech surgical-robotics venture translating and commercializing MRI-compatible pneumatic actuation technologies (PneuAct and PneuARMM)
 - **Current Dual Affiliation:**
-  - Co-founder, **NovoSurface B.V.** (Netherlands) - precision electrochemical surface treatment and finishing for high-tech metal components (https://novosurface.nl/)
+  - Co-founder, **NovoSurface B.V.** (Netherlands)
   - System Lead Engineer, **NTS Development & Engineering** (Hengelo & Eindhoven, Netherlands) - Tier-1 supplier to ASML, KLA, and global high-tech OEMs
 
 ## 2. Career Timeline
@@ -30,6 +33,9 @@ Last Updated: 2026-12-25
 - **YieldStar 500 Compliant Leaf Springs:** Engineered micron-scale Z-direction compliant leaf springs coupling optical fiducials to the mirror carrier via parametric MATLAB stiffness sweeps, Maxima worksheets, Siemens NX FEA, and Concept 4 CAD.
 - **NXE:3800 Heat Shields & Release Discipline:** Matured wafer-stage source heat shields and defectivity shields across wxMaxima heat-exchange calculations, RCW/LCW cooling flow, bolt calculations, ANSYS reviews, and full ASML release closure (PDR, CDR, PIR, TPD/PMI, 12NC/BOM).
 - **Early EUV Feasibility & Automation:** Delivered ATCM installation-guiding concepts and EXE:5000 VES 3-bellow vs. 4-bellow force-decoupler trade-offs (COMVAT supplier data, pressure drop, ANSYS/APDL); built Siemens NXOpen (C#/Python) automation and initiated the VDL ETG Siemens NX engineering community.
+
+### Co-founder | PneuRobotics (Netherlands)
+- Co-founded PneuRobotics to translate and commercialize MRI-compatible pneumatic actuation and surgical-robotics technologies originating from his doctoral research (PneuAct) alongside translational clinical collaborations such as PneuARMM with the University of Twente Surgical Robotics Lab and Medisch Spectrum Twente (MST).
 
 ### PhD & Surgical Robotics Researcher | University of Twente (2014 - 2020) & TU Eindhoven (2012 - 2014)
 - **PneuAct Invention:** Invented PneuAct, a fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-compatible pneumatic stepper actuator with zero metal or electronics inside the scanner bore (published in IEEE ICRA 2018 and IEEE RA-L 2020; featured on Hackaday and U-Today).
