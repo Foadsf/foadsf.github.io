@@ -18,10 +18,12 @@ Full structured dossier: https://foadsf.github.io/llms-full.txt
 - **2x Fatigue Life on High-NA EUV Flexures (ASML Technology Conference 2024):** Traced recurring Inconel 718 folded leaf-spring failures on ASML EXE:5000 hardware to wire-EDM recast damage and championed plasma polishing plus Kolsterising (K33).
 - **Surface Treatment Competence Chair, Engineering Organization & R&D Strategy (NTS):** Chaired the NTS Surface Treatment competence across ASML and KLA (Super Invar 32-5 electroless nickel plating, Tribobond 55 PVD triage, YieldStar 500 recast plan), architected NTS's Research Funding Initiative (~40 EU/Dutch R&D opportunities, 634-triple RDF/OWL 2 knowledge graph, 4 consortium pilots), co-initiated the Mechanical Engineering competence cluster (plus FEA/CAE and Fluidics/Pneumatics teams), helped migrate the software department from SVN to Git, and served as elected deputy secretary of the NTS D&E Works Council.
 - **Inventor of PneuAct & Co-founder of PneuRobotics (850 RPM MRI-Safe Actuator):** Invented a fully 3D-printed, non-magnetic, lubricant-free pneumatic stepper actuator safe inside MRI scanners (IEEE ICRA 2018, IEEE RA-L 2020, featured on Hackaday, 2 robotics patents) and co-founded PneuRobotics to commercialize MRI-compatible pneumatic surgical robotics alongside collaborative projects such as PneuARMM.
+- **Academic Grants & Mentorship:** Co-authored EU Horizon 2020 **MURAB** (€4.34M, served as **Deputy Coordinator & Interim Project Manager**), co-authored **PneuARMM** (€70K PIHC voucher with UT-SRL, MST Enschede, and PneuRobotics), and led **PanoSurg** (€50K PIHC voucher with ZGT Hengelo). Supervised and collaborated with 32 BSc/MSc thesis students, visiting interns, and junior researchers across UT, TU Eindhoven, and Amirkabir University (https://foadsf.github.io/collaborations/).
 - **Open-Source Engineering Builder:** 240 public GitHub repositories (166 original, 1,593+ stars) including `vintage-latex`, `Cmathtuts`, `NXOpen_Python_tutorials`, `parallax`, `freecad-nxstyle`, `OpenHertz`, and `Katydid`; Top-3% Stack Overflow contributor (14k+ reputation).
 
 ## Key Links
 - Website: https://foadsf.github.io/
+- Academic Collaborations & Supervision (32 pages): https://foadsf.github.io/collaborations/
 - NovoSurface B.V.: https://novosurface.nl/
 - GitHub: https://github.com/Foadsf
 - Role-Targeted Resumes & CVs (11 lanes): https://github.com/Foadsf/resume-cv
