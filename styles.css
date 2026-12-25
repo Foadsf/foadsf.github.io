@@ -504,6 +504,7 @@ h2 {
 }
 .index-list { list-style: none; margin: 0 0 1.1rem; padding: 0; display: flex; flex-direction: column; gap: 0.9rem; }
 .index-list li { display: flex; flex-direction: column; gap: 0.15rem; }
+.index-links { line-height: 1.45; color: var(--muted); font-size: 0.86rem; }
 .index-list a { font-size: 0.91rem; font-weight: 600; text-decoration: none; color: var(--navy); }
 .index-list a:hover { color: var(--teal); text-decoration: underline; }
 .index-list a em { font-style: normal; font-family: var(--font-mono); font-size: 0.78rem; color: var(--copper); font-weight: 500; }

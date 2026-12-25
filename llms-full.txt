@@ -62,21 +62,41 @@ Last Updated: 2026-12-25
 - Hackaday (Jul 2018): *An MRI-Safe 3D Printed Pneumatic Stepper Motor* - https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/
 - ASML Technology Conference 2024: Credited on EXE:5000 Inconel 718 folded leaf-spring 2x fatigue-life improvement.
 
-## 5. Open-Source Portfolio (240 Public Repos, 166 Original, 1,593+ Stars)
-- **vintage-latex** (457 stars): Twenty LuaLaTeX and MetaPost (fiziko) examples recreating the engraved classic scientific-paper aesthetic - https://github.com/Foadsf/vintage-latex
-- **Cmathtuts** (444 stars): Curated tutorials for C and Fortran numerical and linear algebra libraries - https://github.com/Foadsf/Cmathtuts
-- **NXOpen_Python_tutorials** (116 stars): Siemens NXOpen Python CAD automation tutorials - https://github.com/Foadsf/NXOpen_Python_tutorials
-- **parallax** (59 stars): Free Android 3D scanner with on-device Structure-from-Motion and dense stereo - https://github.com/Foadsf/parallax
-- **awsomeEngSci** (56 stars): Curated list of Free and Open Source Software for engineering and science - https://github.com/Foadsf/awsomeEngSci
-- **Awesome-FLOSS-CAS** (53 stars): Curated list of FLOSS Computer Algebra Systems - https://github.com/Foadsf/Awesome-FLOSS-CAS
-- **NXtips** (48 stars): Siemens NX keyboard shortcuts, tips, and best practices - https://github.com/Foadsf/NXtips
-- **OpenOBD** (43 stars): Minimal FLOSS Android app for ELM327 Bluetooth OBD-II adapters - https://github.com/Foadsf/OpenOBD
-- **freecad-nxstyle** (20 stars): Siemens NX-style UI/UX workbench for unmodified FreeCAD - https://github.com/Foadsf/freecad-nxstyle
-- **android-microscope** (19 stars): FLOSS Android microscope with manual focus, focus peaking, and handheld super-resolution - https://github.com/Foadsf/android-microscope
-- **OpenHertz** (17 stars): Cross-platform FLOSS Hertzian contact mechanics solver - https://github.com/Foadsf/OpenHertz
-- **Katydid** (11 stars): Grasshopper-style visual programming canvas for FreeCAD with data trees and tolerance analysis - https://github.com/Foadsf/Katydid
-- **freecad-strata** (10 stars): Git-backed Onshape-style versions, workspaces, and releases for FreeCAD - https://github.com/Foadsf/freecad-strata
-- **resume-cv**: 11 role-targeted resumes & CVs (AsciiDoc + LaTeX) plus LinkedIn positioning kit - https://github.com/Foadsf/resume-cv
+## 5. Flagship Open-Source Engineering Software (168 Original / 242 Public Repos)
+
+*Ordered by engineering depth and system scope rather than GitHub star count:*
+
+### CAD, Parametric Mechanical Design & Hardware
+- **freecad-nxstyle:** Siemens NX-style UI/UX workbench for unmodified FreeCAD (ribbon, NX mouse/keyboard shortcuts, NX workflow) - https://github.com/Foadsf/freecad-nxstyle
+- **Katydid:** Grasshopper-style visual programming canvas for FreeCAD with data trees and tolerance analysis (LGPL-2.1) - https://github.com/Foadsf/Katydid
+- **freecad-strata:** Onshape-style versions, workspaces, history, compare, and releases for FreeCAD backed by Git - https://github.com/Foadsf/freecad-strata
+- **CanonCAD:** STEP-native (ISO 10303-21) parametric CAD/CAE/MBD kernel (OCCT + SolveSpace) with a pure native Avalonia/Skia desktop app - https://github.com/Foadsf/CanonCAD
+- **EnderSpark-NX:** Fully parametric FLOSS rebuild of the EnderSpark wire-EDM in FreeCAD 1.1 with NX-Style, PMI, and technical drawings - https://github.com/Foadsf/EnderSpark-NX
+- **TouchSolveCAD:** Touch-first 2D/3D parametric CAD system for Android (Kotlin, Jetpack Compose, C++17 SolveSpace solver) - https://github.com/Foadsf/TouchSolveCAD
+
+### Scientific Computing, Compilers, Simulation & EDA
+- **octalab / octc / octalink:** Complete FLOSS MATLAB & Simulink alternative on unmodified GNU Octave: ahead-of-time `.m`-to-native static C compiler (`octc`), Simulink-style block-diagram editor & simulator (`octalink`), and unified IDE/Compiler/Coder (`octalab`) - https://github.com/Foadsf/octalab · https://github.com/Foadsf/octc · https://github.com/Foadsf/octalink
+- **pyvsm:** Schematic circuit simulator in Python/PySide6 on ngspice with firmware-in-the-loop PIC/AVR co-simulation and virtual instruments - https://github.com/Foadsf/pyvsm
+- **pdae-asymp:** Asymptotic power-series solver CLI for PDE-Modelica systems with native parametric STEP transclusion - https://github.com/Foadsf/pdae-asymp
+- **OpenHertz:** Cross-platform FLOSS Hertzian contact mechanics solver - https://github.com/Foadsf/OpenHertz
+- **edgewise:** Vendor-agnostic logic analyser GUI for sigrok-supported hardware (Python/PySide6) - https://github.com/Foadsf/edgewise
+- **LibreSolvE & SciLoopShaper:** EES-inspired equation solver (C#/ANTLR) and SISO control loop-shaping tool in Scilab - https://github.com/Foadsf/LibreSolvE · https://github.com/Foadsf/SciLoopShaper
+
+### Computational Metrology, Microscopy & Mobile 3D Scanning
+- **microtopos:** Encoderless computational microscopy with live X-Y stitching, shape-from-focus height maps, and ISO 25178-style surface metrology - https://github.com/Foadsf/microtopos
+- **holoscope & android-microscope:** FLOSS Android computational microscopy (Camera2 + C++/Vulkan super-resolution, manual focus peaking, focus stacking) - https://github.com/Foadsf/holoscope · https://github.com/Foadsf/android-microscope
+- **holoscan-core, parallax & vid2sfm:** Vendor-agnostic Android visual-inertial 3D scanning, on-device SfM/dense stereo with metric scale, and monocular video-to-3D - https://github.com/Foadsf/holoscan-core · https://github.com/Foadsf/parallax · https://github.com/Foadsf/vid2sfm
+
+### Low-Level Systems, Verification & Utilities
+- **c99gui:** Pure ISO C99 2D vector graphics and immediate-mode desktop GUI framework with zero external dependencies - https://github.com/Foadsf/c99gui
+- **barellm:** Freestanding ISO C99 bare-metal & heterogeneous LLM inference engine (CPU SDOT, OpenCL, Vulkan SPIR-V) - https://github.com/Foadsf/barellm
+- **telos:** Task verification harness for AI agents where work closes only when a locked, failing-first test passes and signs a receipt - https://github.com/Foadsf/telos
+- **winzsh & wine-cmd:** Native cross-platform shell portability (`zsh` 5.9 on Windows; Wine `cmd.exe` as a portable binary) - https://github.com/Foadsf/winzsh · https://github.com/Foadsf/wine-cmd
+- **OpenOBD:** Minimal privacy-first FLOSS Android app for ELM327 Bluetooth OBD-II adapters - https://github.com/Foadsf/OpenOBD
+
+### Community Guides, Templates & Career Portfolio
+- **resume-cv:** 11 role-targeted resumes & CVs (AsciiDoc + LaTeX) plus LinkedIn positioning kit - https://github.com/Foadsf/resume-cv
+- Popular community references & templates: `vintage-latex` (LuaLaTeX/MetaPost scientific papers), `Cmathtuts` (C/Fortran numerical libraries), `NXOpen_Python_tutorials` (Siemens NXOpen automation), `awsomeEngSci`, `Awesome-FLOSS-CAS`, `NXtips`.
 
 ## 6. Verified Profiles & Contact
 - Homepage: https://foadsf.github.io/
