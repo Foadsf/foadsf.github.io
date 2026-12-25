@@ -29,6 +29,9 @@ Full structured dossier: https://foadsf.github.io/llms-full.txt
 - Role-Targeted Resumes & CVs (11 lanes): https://github.com/Foadsf/resume-cv
 - LinkedIn: https://www.linkedin.com/in/fsfarimani/
 - ORCID: https://orcid.org/0000-0002-5603-7625
+- Google Scholar: https://scholar.google.com/citations?user=Ph6E9AoAAAAJ
+- ResearchGate: https://www.researchgate.net/profile/Foad-Farimani
+- Academia.edu: https://independentresearcher.academia.edu/FoadSFarimani
 - OpenAlex: https://openalex.org/A5102908043
 - Stack Overflow: https://stackoverflow.com/users/4999991
 - X / Twitter: https://x.com/fsfarimani
