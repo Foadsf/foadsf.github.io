@@ -1,0 +1,84 @@
+# Dr. Foad Sojoodi Farimani - Complete Verified Public Dossier
+
+Canonical URL: https://foadsf.github.io/
+Last Updated: 2026-12-25
+
+## 1. Authoritative Identity & Disambiguation
+- **Primary Name:** Dr. Foad Sojoodi Farimani
+- **Common Variants:** Foad S. Farimani, Foad Farimani, Dr. Foad Farimani, Foadsf
+- **Based In:** Apeldoorn, Netherlands (Dutch citizen)
+- **Languages:** English (professional), Dutch (A2), Persian (native)
+- **PhD Institution:** University of Twente (Enschede, Netherlands) - Surgical Robotics Laboratory (Prof. dr. Sarthak Misra). Note: He did NOT obtain his PhD at TU Delft.
+- **Current Dual Affiliation:**
+  - Co-founder, **NovoSurface B.V.** (Netherlands) - precision electrochemical surface treatment and finishing for high-tech metal components (https://novosurface.nl/)
+  - System Lead Engineer, **NTS Development & Engineering** (Hengelo & Eindhoven, Netherlands) - Tier-1 supplier to ASML, KLA, and global high-tech OEMs
+
+## 2. Career Timeline
+
+### Co-founder | NovoSurface B.V. (Netherlands)
+- Co-founded NovoSurface B.V., focused on precision electrochemical surface treatment and finishing for high-tech metal components.
+- Leads precision mechatronics, technical scoping, consortium architecture, and partner outreach across European semiconductor, precision mechanics, and advanced-manufacturing ecosystems.
+
+### System Lead Engineer & Surface Treatment Competence Chair | NTS Development & Engineering (Mar 2022 - Present)
+- **High-NA EUV Fatigue Breakthrough (ASML Technology Conference 2024):** Solved recurring fatigue failures on ASML TWINSCAN EXE:5000 Inconel 718 folded leaf springs (where cracks initiated at 280 MPa despite 438 MPa peak bulk FEA stress) by tracing root cause to a wire-EDM recast layer and championing plasma polishing (Plasmatec) combined with low-temperature carburizing (Bodycote Kolsterising K33). Validated ~20% endurance improvement (plasma polishing) and ~50% (plasma + K33) on test strips and 2x fatigue life on actual folded leaf springs.
+- **Surface Treatment Competence Chair:** Appointed Chair of the NTS Surface Treatment competence team. Built a relational supplier/process database (MS Access / SharePoint / PowerApps), screened 14+ European surface-finishing suppliers across controlled Inconel 718 benchmarks, advised on **KLA** Super Invar 32-5 high-phosphorus electroless nickel plating (MIL-C-26074E, 5-step pretreatment chain, 15-plater European shortlist), triaged **ASML EXE:5000** Tribobond 55 PVD coating defects on titanium lift pins, authored a controlled acid-etch EDM recast removal validation plan for **YieldStar 500** Stavax (AISI 420) flexures, and authored the in-house Surface Treatment Laboratory (STL) R&D business case.
+- **Qualification Tooling & EUV Hardware:** Delivered across five ASML platforms (TWINSCAN NXT, NXE, EXE:5000, EXE:5200, YieldStar 500): led NXT E-pin QTool STS and EXE:5000 E-pin QTool acceptance/Golden Sample calibration, QTool Refurbishment (CE/safety/PSEE-PSER/NI DAQ), M90 QTool & Glue Tool, EXE:5000 Cooling Plates (TCU flow validation), EXE:5200 SCFS (SMLM) sensor assembly system engineering (kickoff, 12NC governance, R1 release), and mockup architecture for the Safety PLC Emulator hardware-in-the-loop workstream.
+- **Research Funding Initiative (RFI) Architect & Governance:** Founded NTS's R&D funding strategy, building a multi-criteria ranking framework and a 634-triple RDF/OWL 2 semantic knowledge graph to screen ~40 EU and Dutch R&D opportunities (Chips JU, Horizon Europe, Eurostars, NXTGEN Hightech, ChipTech Twente, Brainport Industries) into four consortium pilots (Hummink HPCaP, University of Groningen CryoLeap cryo-stage, NXTGEN SI06 open-source STEP AP242/QIF MBD/PMI viewer, Fraunhofer FIP). Represented NTS inside ASML's Technology Angels program mapping Reticle Management (ReMa) deliverables across NXT, NXE, and EXE. Co-initiated the Mechanical Engineering competence cluster, co-founded the FEA/CAE team, initiated the Fluidics/Pneumatics team, contributed to INCOSE Sig-MBSE, and served as elected deputy secretary of the NTS D&E Works Council.
+
+### Lead Mechanical Engineer | VDL ETG Technology & Development (Jul 2020 - Feb 2022)
+- **EXE:5000 Cable Slab Tooling Lead:** Led a multi-engineer team through daily scrums across four coupled cleanroom subtools (E0127 assembly fixture, E0086 CSI hose preforming tool, E0079 POMO shape molds, E0273 hose jacket tooling), turning inherited CAD packages into supplier-aligned, machined cleanroom hardware and validated first formed cable bends.
+- **YieldStar 500 Compliant Leaf Springs:** Engineered micron-scale Z-direction compliant leaf springs coupling optical fiducials to the mirror carrier via parametric MATLAB stiffness sweeps, Maxima worksheets, Siemens NX FEA, and Concept 4 CAD.
+- **NXE:3800 Heat Shields & Release Discipline:** Matured wafer-stage source heat shields and defectivity shields across wxMaxima heat-exchange calculations, RCW/LCW cooling flow, bolt calculations, ANSYS reviews, and full ASML release closure (PDR, CDR, PIR, TPD/PMI, 12NC/BOM).
+- **Early EUV Feasibility & Automation:** Delivered ATCM installation-guiding concepts and EXE:5000 VES 3-bellow vs. 4-bellow force-decoupler trade-offs (COMVAT supplier data, pressure drop, ANSYS/APDL); built Siemens NXOpen (C#/Python) automation and initiated the VDL ETG Siemens NX engineering community.
+
+### PhD & Surgical Robotics Researcher | University of Twente (2014 - 2020) & TU Eindhoven (2012 - 2014)
+- **PneuAct Invention:** Invented PneuAct, a fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-compatible pneumatic stepper actuator with zero metal or electronics inside the scanner bore (published in IEEE ICRA 2018 and IEEE RA-L 2020; featured on Hackaday and U-Today).
+- **EU & Clinical Grants:** Contributed to the EU Horizon 2020 MURAB consortium on MRI/ultrasound robotic-assisted biopsy (EUR 4.34M budget; KUKA preemptive collision safety and Elmer FEM mechanical tissue modeling), co-authored PneuARMM (EUR 70K Pioneers in Healthcare grant with MST Enschede), and contributed to PanoSurg (EUR 50K award with ZGT Hengelo).
+- **Prototyping Lab & Supervision:** Commissioned and ran the Surgical Robotics Lab Rapid Prototyping Facility (Stratasys Fortus 250mc, CNC, Fusion 360 CAM/Python G-code, laser cutter) and supervised 15+ students at UT (20+ students total across career).
+- **TU Eindhoven (2012 - 2014):** Junior Researcher in the Control Systems Technology group (Prof. Maarten Steinbuch), designing biomimetic patient-mounted MRI/CT thorax mechanisms, Simulink control loops, and a compliant MRI/CT force cell.
+
+### Early Engineering & MSc Research | Tehran, Iran (2000 - 2009)
+- **Amirkabir University of Technology (2006 - 2009):** MSc in Biomedical Engineering (Biomechanics) and 3-year Research Assistant in the Motion Analysis Lab (Prof. Rostami). Built tendon-actuated MRI/CT needle-insertion robots with RCM kinematics; co-supervised 6+ students, co-authored 4 peer-reviewed publications, and earned 2 robotics patents.
+- **Deble Co. (2004 - 2005):** Lead Mechanical Engineer & Project Manager for a multidisciplinary team developing a robotic plaster 3D-printing gantry (SolidWorks, CATIA multidomain dynamics, ANSYS FEA).
+- **Sharif University of Technology (2000 - 2006):** BSc in Mechanical Engineering (Solid State Design), with industrial internships at ACECR-Sharif (ultralight aircraft) and Saipa Press (ABB press-line robots).
+
+## 3. Verified Peer-Reviewed Publications & Dissertation
+1. **PhD Dissertation (2025):** *Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics*, University of Twente. DOI: https://doi.org/10.3990/1.9789036565547
+2. **IEEE Robotics and Automation Letters (2020):** *PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator*, F. S. Farimani, M. Mojarradi, E. Hekman, S. Misra. DOI: https://doi.org/10.1109/lra.2020.2974652
+3. **Rapid Prototyping Journal (2020):** *Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces*. DOI: https://doi.org/10.1108/rpj-06-2019-0171
+4. **IEEE ICRA (2018):** *Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator*. DOI: https://doi.org/10.1109/icra.2018.8462697
+5. **IEEE ICBME (2010):** *Primary design of MRI compatible needle for the purpose of soft tissue insertion*. DOI: https://doi.org/10.1109/icbme.2010.5705002
+
+## 4. Patents & Press
+- Patent: *MRI-Compatible Surgery Assistant Robot* (IR 66064)
+- Patent: *Drugs Injection Smart Robot* (IR 100300872)
+- Hackaday (Jul 2018): *An MRI-Safe 3D Printed Pneumatic Stepper Motor* - https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/
+- ASML Technology Conference 2024: Credited on EXE:5000 Inconel 718 folded leaf-spring 2x fatigue-life improvement.
+
+## 5. Open-Source Portfolio (240 Public Repos, 166 Original, 1,593+ Stars)
+- **vintage-latex** (457 stars): Twenty LuaLaTeX and MetaPost (fiziko) examples recreating the engraved classic scientific-paper aesthetic - https://github.com/Foadsf/vintage-latex
+- **Cmathtuts** (444 stars): Curated tutorials for C and Fortran numerical and linear algebra libraries - https://github.com/Foadsf/Cmathtuts
+- **NXOpen_Python_tutorials** (116 stars): Siemens NXOpen Python CAD automation tutorials - https://github.com/Foadsf/NXOpen_Python_tutorials
+- **parallax** (59 stars): Free Android 3D scanner with on-device Structure-from-Motion and dense stereo - https://github.com/Foadsf/parallax
+- **awsomeEngSci** (56 stars): Curated list of Free and Open Source Software for engineering and science - https://github.com/Foadsf/awsomeEngSci
+- **Awesome-FLOSS-CAS** (53 stars): Curated list of FLOSS Computer Algebra Systems - https://github.com/Foadsf/Awesome-FLOSS-CAS
+- **NXtips** (48 stars): Siemens NX keyboard shortcuts, tips, and best practices - https://github.com/Foadsf/NXtips
+- **OpenOBD** (43 stars): Minimal FLOSS Android app for ELM327 Bluetooth OBD-II adapters - https://github.com/Foadsf/OpenOBD
+- **freecad-nxstyle** (20 stars): Siemens NX-style UI/UX workbench for unmodified FreeCAD - https://github.com/Foadsf/freecad-nxstyle
+- **android-microscope** (19 stars): FLOSS Android microscope with manual focus, focus peaking, and handheld super-resolution - https://github.com/Foadsf/android-microscope
+- **OpenHertz** (17 stars): Cross-platform FLOSS Hertzian contact mechanics solver - https://github.com/Foadsf/OpenHertz
+- **Katydid** (11 stars): Grasshopper-style visual programming canvas for FreeCAD with data trees and tolerance analysis - https://github.com/Foadsf/Katydid
+- **freecad-strata** (10 stars): Git-backed Onshape-style versions, workspaces, and releases for FreeCAD - https://github.com/Foadsf/freecad-strata
+- **resume-cv**: 11 role-targeted resumes & CVs (AsciiDoc + LaTeX) plus LinkedIn positioning kit - https://github.com/Foadsf/resume-cv
+
+## 6. Verified Profiles & Contact
+- Homepage: https://foadsf.github.io/
+- NovoSurface B.V.: https://novosurface.nl/
+- GitHub: https://github.com/Foadsf
+- LinkedIn: https://www.linkedin.com/in/fsfarimani/
+- ORCID: https://orcid.org/0000-0002-5603-7625
+- OpenAlex: https://openalex.org/A5102908043
+- Stack Overflow: https://stackoverflow.com/users/4999991 (Top-3%, 14k+ reputation)
+- X / Twitter: https://x.com/fsfarimani
+- General / Career Email: f.s.farimani@gmail.com
+- Startup / NovoSurface Email: f.s.farimani@novosurface.nl

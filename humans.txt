@@ -1,0 +1,12 @@
+/* TEAM */
+Author: Dr. Foad Sojoodi Farimani
+Site: https://foadsf.github.io/
+GitHub: https://github.com/Foadsf
+LinkedIn: https://www.linkedin.com/in/fsfarimani/
+ORCID: https://orcid.org/0000-0002-5603-7625
+Location: Apeldoorn, Netherlands
+
+/* SITE */
+Last update: 2026-12-25
+Standards: HTML5, CSS3, ES2022, Schema.org JSON-LD, OpenGraph, llmstxt.org
+Software: Static HTML/CSS/JS hosted on GitHub Pages
