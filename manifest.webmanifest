@@ -1,11 +1,11 @@
 {
   "name": "Dr. Foad Sojoodi Farimani",
   "short_name": "Foad Farimani",
-  "description": "Deep-tech co-founder, systems architect, surgical-robotics inventor, and open-source engineering builder.",
+  "description": "Deep-tech co-founder, systems architect, surgical-robotics inventor, and precision engineering builder.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f8f9fb",
-  "theme_color": "#123a63",
+  "background_color": "#faf8f5",
+  "theme_color": "#143656",
   "icons": [
     {
       "src": "/assets/favicon.svg",

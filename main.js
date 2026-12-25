@@ -1,42 +1,48 @@
 (function () {
   "use strict";
 
-  // 1. Color theme toggle with system preference fallback
+  // 1. Theme toggle with localStorage + system preference
   const root = document.documentElement;
   const saved = localStorage.getItem("foad-theme");
   if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
     root.setAttribute("data-theme", "dark");
   }
-
-  const toggle = document.getElementById("themeToggle");
-  if (toggle) {
-    toggle.addEventListener("click", function () {
+  const themeBtn = document.getElementById("themeToggle");
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
       localStorage.setItem("foad-theme", next);
     });
   }
 
-  // 2. Interactive domain filter for Selected Track Record cards
-  const filterBtns = document.querySelectorAll(".filter-btn");
-  const cards = document.querySelectorAll("#impactGrid .case-card");
-  filterBtns.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      const target = btn.getAttribute("data-filter");
-      filterBtns.forEach(function (b) {
-        const active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", active ? "true" : "false");
-      });
-      cards.forEach(function (card) {
-        const cat = card.getAttribute("data-category");
-        const show = target === "all" || cat === target;
-        card.classList.toggle("is-hidden", !show);
+  // 2. Responsive mobile drawer menu
+  const menuBtn = document.getElementById("menuToggle");
+  const drawer = document.getElementById("mobileDrawer");
+  if (menuBtn && drawer) {
+    menuBtn.addEventListener("click", function () {
+      const open = !drawer.hidden;
+      drawer.hidden = open;
+      menuBtn.setAttribute("aria-expanded", open ? "false" : "true");
+    });
+    drawer.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        drawer.hidden = true;
+        menuBtn.setAttribute("aria-expanded", "false");
       });
     });
-  });
+  }
 
-  // 3. One-click email copy buttons
+  // 3. Role-targeted CV dropdown sync
+  const cvSelect = document.getElementById("cvSelect");
+  const cvGoBtn = document.getElementById("cvGoBtn");
+  if (cvSelect && cvGoBtn) {
+    cvSelect.addEventListener("change", function () {
+      cvGoBtn.setAttribute("href", cvSelect.value);
+    });
+  }
+
+  // 4. One-click email copy buttons
   document.querySelectorAll(".copy-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
       const text = btn.getAttribute("data-copy");
@@ -49,7 +55,7 @@
     });
   });
 
-  // 4. Lightweight scroll-spy for desktop navigation
+  // 5. Scroll-spy for desktop nav
   const navLinks = Array.from(document.querySelectorAll(".site-nav a[href^='#']"));
   const sections = navLinks
     .map(function (a) { return document.querySelector(a.getAttribute("href")); })
@@ -66,7 +72,7 @@
           });
         });
       },
-      { rootMargin: "-35% 0px -55% 0px" }
+      { rootMargin: "-30% 0px -60% 0px" }
     );
     sections.forEach(function (s) { observer.observe(s); });
   }
