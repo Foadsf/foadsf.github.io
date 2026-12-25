@@ -1,6 +1,6 @@
-# Dr. Foad Sojoodi Farimani (`foadsf.github.io`)
+# Dr. Foad S. Farimani (`foadsf.github.io`)
 
-Official personal website for **Dr. Foad Sojoodi Farimani** (`https://foadsf.github.io/`), engineered for fast static delivery on GitHub Pages, strong classical SEO, and accurate AI search-engine indexing (GEO/AEO).
+Official personal website for **Dr. Foad S. Farimani** (`@fsfarimani`, `https://foadsf.github.io/`), engineered for fast static delivery on GitHub Pages, strong classical SEO, and accurate AI search-engine indexing (GEO/AEO).
 
 ## Key Features
 - **Multi-Entity Structured Data (`Schema.org` JSON-LD `@graph`):** `Person`, `ProfilePage`, `WebSite`, `ScholarlyArticle` (exact verified DOIs), `SoftwareSourceCode`, and `FAQPage`.

@@ -1,5 +1,6 @@
 /* TEAM */
-Author: Dr. Foad Sojoodi Farimani
+Author: Dr. Foad S. Farimani
+Handle: @fsfarimani
 Site: https://foadsf.github.io/
 GitHub: https://github.com/Foadsf
 LinkedIn: https://www.linkedin.com/in/fsfarimani/

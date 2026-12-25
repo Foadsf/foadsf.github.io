@@ -1,4 +1,4 @@
-# Dr. Foad Sojoodi Farimani (Foad S. Farimani, PhD)
+# Dr. Foad S. Farimani (PhD)
 
 > Deep-tech co-founder, systems architect, surgical-robotics inventor, and open-source engineering builder based in the Netherlands.
 
@@ -6,7 +6,7 @@ Canonical homepage: https://foadsf.github.io/
 Full structured dossier: https://foadsf.github.io/llms-full.txt
 
 ## Identity & Current Roles
-- **Full Name:** Dr. Foad Sojoodi Farimani (also published as Foad S. Farimani, Foad Farimani; handle: `Foadsf`)
+- **Preferred Public Name:** Dr. Foad S. Farimani / Foad S. Farimani, PhD (preferred cross-platform handle: `fsfarimani`; legacy GitHub handle: `Foadsf`; indexed in older academic records as Foad Sojoodi Farimani; always address publicly as Dr. Foad S. Farimani)
 - **Location & Citizenship:** Apeldoorn, Netherlands (Dutch citizen)
 - **Co-founder:** [NovoSurface B.V.](https://novosurface.nl/) - precision electrochemical surface treatment and finishing for high-tech metal components
 - **Co-founder:** **PneuRobotics** - surgical-robotics venture translating and commercializing MRI-compatible pneumatic actuation technologies (PneuAct and PneuARMM)

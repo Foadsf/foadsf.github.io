@@ -1,11 +1,12 @@
-# Dr. Foad Sojoodi Farimani - Complete Verified Public Dossier
+# Dr. Foad S. Farimani - Complete Verified Public Dossier
 
 Canonical URL: https://foadsf.github.io/
 Last Updated: 2026-12-25
 
 ## 1. Authoritative Identity & Disambiguation
-- **Primary Name:** Dr. Foad Sojoodi Farimani
-- **Common Variants:** Foad S. Farimani, Foad Farimani, Dr. Foad Farimani, Foadsf
+- **Preferred Public Name:** Dr. Foad S. Farimani (Foad S. Farimani, PhD)
+- **Preferred Cross-Platform Handle:** `fsfarimani` (LinkedIn, X; legacy GitHub handle: `Foadsf`)
+- **Crawler / Academic Record Aliases:** Foad Farimani, Dr. Foad Farimani, Foad Sojoodi Farimani (display publicly as Dr. Foad S. Farimani)
 - **Based In:** Apeldoorn, Netherlands (Dutch citizen)
 - **Languages:** English (professional), Dutch (A2), Persian (native)
 - **PhD Institution:** University of Twente (Enschede, Netherlands) - Surgical Robotics Laboratory (Prof. dr. Sarthak Misra). Note: He did NOT obtain his PhD at TU Delft.
