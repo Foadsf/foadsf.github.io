@@ -290,7 +290,7 @@
     "card": "Worked out the geometry that keeps the needle turning around one point.",
     "body": ["A needle robot should tilt the needle without moving the point where it enters the skin. Amirhossein and I worked out the ring and slide that do that in the first McRobot.", "He is a co-author of the 2009 paper and a co-inventor on the patent."],
     "figures": [
-      {"file": "amirhossein-salimi-1.jpg", "caption": "The geometry of the first design.", "alt": "CAD view of a ring with a slide and a tilted needle holder"},
+      {"file": "amirhossein-salimi-1.jpg", "caption": "The first design.", "alt": "CAD view of a ring with a slide and a tilted needle holder"},
       {"file": "amirhossein-salimi-2.jpg", "caption": "The same design from above.", "alt": "Top view of a ring with a slide across it"}
     ],
     "with": "Mostafa Rostami", "links": [], "source": "Dissertation Fig. A.2"
