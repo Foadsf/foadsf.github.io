@@ -28,6 +28,7 @@ Written as Foad S. Farimani or Dr. Foad S. Farimani. Handle: fsfarimani (GitHub:
 - Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator, IEEE ICRA, 2018: https://doi.org/10.1109/icra.2018.8462697
 
 ## Links
+- My work on chip-making machines at NTS and VDL ETG: https://foadsf.github.io/machines/
 - People I worked with: https://foadsf.github.io/collaborations/
 - https://github.com/Foadsf
 - https://www.linkedin.com/in/fsfarimani/
@@ -40,6 +41,27 @@ Written as Foad S. Farimani or Dr. Foad S. Farimani. Handle: fsfarimani (GitHub:
 - https://x.com/fsfarimani
 - https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/
 - Email: f.s.farimani@gmail.com, or f.s.farimani@novosurface.nl for NovoSurface
+
+## Machines that make chips
+Since 2020 I've worked on parts, tools and test machines for the equipment that makes computer chips, first at VDL ETG and since 2022 at NTS.
+
+### NTS Development & Engineering
+System lead engineer, since 2022
+- Springs that broke too early: A set of thin folded leaf springs kept cracking where the calculations said they were safe. The cause was the thin damaged layer that wire cutting leaves on the metal. Polishing it off and then hardening the surface doubled their life.
+- Surface treatment: That problem grew into a competence team, which I chaired. We compared suppliers across Europe on the same small test pieces, and helped other projects with polishing, plating and coating problems. I also wrote the proposal for a surface treatment lab of our own.
+- Test machines: Before a module goes to the customer, a test machine checks that it doesn't leak, moves as it should and is clean. I led the project for one of these machines and worked on several others.
+- Cooling plates: Metal plates with water channels inside keep parts of the machine at a steady temperature. I worked out how to test them, and measured how easily the water flows through.
+- A stand-in for the safety controller: The safety controller stops the machine when something is wrong. We built an emulator that behaves like it, so the software can be tested without the real machine. I led the design of the mock-up.
+I also did the system engineering for a sensor assembly, designed a tool for gluing small parts, helped start the finite element and fluidics teams, and looked for partners and funding for new research.
+
+### VDL ETG Technology & Development
+Lead mechanical engineer, 2020 to 2022
+- Cables and hoses that move: The moving parts of a chip-making machine are fed by flat bundles of cables and hoses. They have to bend in exactly the right shape without a kink. I led a small team that designed the tools to shape, clamp and assemble them.
+- Moulds for the bends: Each bend got its own mould or bending block. We took them from the first CAD model to finished tools on the shop floor, and checked them with the first real hoses.
+- Springs for an optical part: A flexure is a metal spring cut from one piece. These had to hold a small optical part and let it move a tiny bit in one direction only. I worked out the stiffness with short scripts and checked it with computer simulations.
+- Heat shields: Thin water-cooled panels keep heat away from the most sensitive part of the machine. I worked on the heat, cooling water and bolt calculations, and on the reviews and drawings needed to have them made.
+I started there with a guide for mounting a heavy cabinet, and with a comparison of flexible bellows that keep forces away from a sensitive part.
+https://foadsf.github.io/machines/
 
 ## People and projects, 2006 to 2020
 

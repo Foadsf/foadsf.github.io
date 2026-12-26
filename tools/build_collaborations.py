@@ -1,4 +1,6 @@
-"""Build the collaborations pages, sitemap.xml and llms-full.txt from tools/collaborations.json.
+"""Build the collaborations pages, the machines page, sitemap.xml and llms-full.txt.
+
+The text comes from tools/collaborations.json and tools/machines.json.
 
     python tools/build_collaborations.py          check the data, then write everything
     python tools/build_collaborations.py --check  check only, and fail if a page is out of date
@@ -18,6 +20,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = Path(__file__).with_name("collaborations.json")
+MACHINES = Path(__file__).with_name("machines.json")
 IMAGES = ROOT / "assets" / "collab"
 SITE = "https://foadsf.github.io"
 UPDATED = "2026-12-26"
@@ -70,6 +73,29 @@ def problems(people):
     return out
 
 
+def machine_problems(m):
+    out = []
+    projects = [p for j in m["jobs"] for p in j["projects"]]
+    files = [p["file"] for p in projects]
+    out += [f"{f}: used twice on the machines page" for f in {f for f in files if files.count(f) > 1}]
+    for p in projects:
+        path = ROOT / p["file"].lstrip("/")
+        if not path.is_file():
+            out.append(f"{p['file']}: missing")
+        elif Image.open(path).size != (p["width"], p["height"]):
+            out.append(f"{p['file']}: size does not match machines.json")
+        if not p.get("alt") or not p.get("caption"):
+            out.append(f"{p['name']}: no caption or alt text")
+    unused = {f"/assets/work/{x.name}" for x in (ROOT / "assets" / "work").glob("*.*")} - set(files)
+    out += [f"{f}: not used" for f in unused]
+    words = " ".join([m["description"], m["note"], *(j["also"] for j in m["jobs"]), *(p["text"] + p["caption"] for p in projects)])
+    # words that must stay off the page, kept in a local file that is not in git
+    local = ROOT / "_masters" / "private_words.txt"
+    private = re.compile(local.read_text(encoding="utf-8").strip() if local.is_file() else r"(?!)", re.I)
+    out += [f"machines: wording '{x.group(0)}'" for r in (BANNED, private) for x in r.finditer(words)]
+    return out
+
+
 def head(title, description, path, image, graph):
     data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     return f"""<!DOCTYPE html>
@@ -102,13 +128,13 @@ def head(title, description, path, image, graph):
 """
 
 
-def shell(body):
+def shell(body, current="/collaborations/"):
     """Header and footer are taken from the homepage, so they can never drift apart."""
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     header = re.search(r'  <header class="site-header".*?</header>\n', home, re.S).group(0)
     footer = re.search(r'  <footer class="site-footer">.*?</footer>\n', home, re.S).group(0)
     header = header.replace('href="#top"', 'href="/"').replace('href="#', 'href="/#')
-    header = header.replace('<a href="/collaborations/">', '<a class="is-current" href="/collaborations/">', 1)
+    header = header.replace(f'<a href="{current}">', f'<a class="is-current" href="{current}">', 1)
     return (
         '<body>\n  <a class="skip-link" href="#main">Skip to main content</a>\n'
         f'{header}\n  <main id="main">\n{body}  </main>\n\n{footer}\n  <script src="/main.js" defer></script>\n</body>\n</html>\n'
@@ -218,14 +244,63 @@ def hub(people):
     return head("People I've worked with | Foad S. Farimani", text, "/collaborations/", "/assets/collab/ruud-spoor-1.jpg", graph) + shell(body)
 
 
+def machines_page(m):
+    path = "/machines/"
+    graph = [
+        {
+            "@type": "WebPage", "url": SITE + path, "name": m["title"], "description": m["description"],
+            "isPartOf": {"@id": f"{SITE}/#website"}, "author": {"@id": f"{SITE}/#person"},
+        },
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
+            {"@type": "ListItem", "position": 2, "name": m["title"], "item": SITE + path},
+        ]},
+    ]
+    body = f"""    <section class="section">
+      <div class="container">
+        <div class="page-intro">
+          <h1>{e(m["title"])}</h1>
+          <p>{e(m["description"])} {e(m["note"])}</p>
+        </div>
+"""
+    first = True
+    for j in m["jobs"]:
+        body += f"""        <section class="job" id="{j["id"]}">
+          <h2>{e(j["employer"])}</h2>
+          <p class="job-role">{e(j["role"])}</p>
+          <div class="gallery-grid">
+"""
+        for p in j["projects"]:
+            load = 'fetchpriority="high"' if first else 'loading="lazy"'
+            first = False
+            body += f"""            <article class="gallery-frame project">
+              <img src="{p["file"]}" alt="{e(p["alt"])}" width="{p["width"]}" height="{p["height"]}" {load} decoding="async">
+              <span class="media-caption">{e(p["caption"].rstrip("."))} (illustration).</span>
+              <h3>{e(p["name"])}</h3>
+              <p>{e(p["text"])}</p>
+            </article>
+"""
+        body += f"""          </div>
+          <p class="section-more">{e(j["also"])}</p>
+        </section>
+"""
+    body += "      </div>\n    </section>\n"
+    image = m["jobs"][0]["projects"][0]["file"]
+    return head(f"{m['title']} | Foad S. Farimani", m["description"], path, image, graph) + shell(body, path)
+
+
 def sitemap(people):
-    urls = ["/", "/collaborations/", *(f"/collaborations/{p['slug']}/" for p in people)]
+    urls = ["/", "/machines/", "/collaborations/", *(f"/collaborations/{p['slug']}/" for p in people)]
     rows = "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{UPDATED}</lastmod></url>\n" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}</urlset>\n'
 
 
-def llms_full(people):
-    out = (ROOT / "llms.txt").read_text(encoding="utf-8").rstrip() + "\n\n## People and projects, 2006 to 2020\n"
+def llms_full(people, m):
+    out = (ROOT / "llms.txt").read_text(encoding="utf-8").rstrip() + f"\n\n## {m['title']}\n{m['description']}\n"
+    for j in m["jobs"]:
+        out += f"\n### {j['employer']}\n{j['role']}\n"
+        out += "".join(f"- {p['name']}: {p['text']}\n" for p in j["projects"]) + j["also"] + "\n"
+    out += f"{SITE}/machines/\n\n## People and projects, 2006 to 2020\n"
     for p in people:
         title = f' Title: "{p["title"]}".' if p["title"] else ""
         out += f"\n### {p['name']}\n{p['role']}, {PLACES[p['place']][0]}, {p['years']}. {p['topic']}.{title}\n{' '.join(p['body'])}\n{SITE}/collaborations/{p['slug']}/\n"
@@ -234,10 +309,11 @@ def llms_full(people):
 
 def main():
     people = json.loads(DATA.read_text(encoding="utf-8"))
-    found = problems(people)
+    machines = json.loads(MACHINES.read_text(encoding="utf-8"))
+    found = problems(people) + machine_problems(machines)
     if found:
         raise SystemExit("Not built:\n  " + "\n  ".join(found))
-    pages = {ROOT / "collaborations" / "index.html": hub(people), ROOT / "sitemap.xml": sitemap(people), ROOT / "llms-full.txt": llms_full(people)}
+    pages = {ROOT / "collaborations" / "index.html": hub(people), ROOT / "sitemap.xml": sitemap(people), ROOT / "llms-full.txt": llms_full(people, machines), ROOT / "machines" / "index.html": machines_page(machines)}
     for i, p in enumerate(people):
         pages[ROOT / "collaborations" / p["slug"] / "index.html"] = person_page(p, people[i - 1], people[(i + 1) % len(people)])
     if "--check" in sys.argv:

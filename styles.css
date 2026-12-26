@@ -423,6 +423,12 @@ h2 {
 }
 .gallery-frame figcaption strong { display: block; color: var(--navy); font-size: 0.95rem; }
 .section-more { margin: 2.4rem 0 0; color: var(--muted); }
+.job { margin-top: clamp(2.2rem, 4vw, 3.2rem); scroll-margin-top: 6rem; }
+.job + .job { margin-top: clamp(3.5rem, 7vw, 5.5rem); }
+.job h2 { font-size: clamp(1.5rem, 2.6vw, 2.05rem); }
+.job-role { margin: 0.4rem 0 1.8rem; color: var(--muted); }
+.project h3 { margin: 0.9rem 0 0.35rem; font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; line-height: 1.25; color: var(--navy); }
+.project p { margin: 0; text-wrap: pretty; }
 .stories { display: grid; gap: clamp(3rem, 6vw, 5rem); }
 
 /* Curated Index (3 Calm Columns) */

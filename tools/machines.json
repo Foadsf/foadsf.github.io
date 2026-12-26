@@ -1,0 +1,86 @@
+{
+  "title": "Machines that make chips",
+  "description": "Since 2020 I've worked on parts, tools and test machines for the equipment that makes computer chips, first at VDL ETG and since 2022 at NTS.",
+  "note": "The machines belong to customers, so the pictures here are simplified illustrations, not the real designs.",
+  "jobs": [
+    {
+      "id": "nts",
+      "employer": "NTS Development & Engineering",
+      "role": "System lead engineer, since 2022",
+      "projects": [
+        {
+          "name": "Springs that broke too early",
+          "text": "A set of thin folded leaf springs kept cracking where the calculations said they were safe. The cause was the thin damaged layer that wire cutting leaves on the metal. Polishing it off and then hardening the surface doubled their life.",
+          "file": "/assets/surface_integrity.jpg", "width": 1365, "height": 768,
+          "alt": "Two folded leaf springs on a granite plate, a matte one and a polished one",
+          "caption": "A leaf spring as cut, and after polishing."
+        },
+        {
+          "name": "Surface treatment",
+          "text": "That problem grew into a competence team, which I chaired. We compared suppliers across Europe on the same small test pieces, and helped other projects with polishing, plating and coating problems. I also wrote the proposal for a surface treatment lab of our own.",
+          "file": "/assets/work/work-coupons.jpg", "width": 1200, "height": 900,
+          "alt": "Six small T-shaped metal test pieces in a row, from dull to polished",
+          "caption": "Test pieces, from as cut to polished."
+        },
+        {
+          "name": "Test machines",
+          "text": "Before a module goes to the customer, a test machine checks that it doesn't leak, moves as it should and is clean. I led the project for one of these machines and worked on several others.",
+          "file": "/assets/work/work-tester.jpg", "width": 1200, "height": 900,
+          "alt": "A bench-top test machine in a clear enclosure with a signal light and an emergency stop",
+          "caption": "A test machine for a small module."
+        },
+        {
+          "name": "Cooling plates",
+          "text": "Metal plates with water channels inside keep parts of the machine at a steady temperature. I worked out how to test them, and measured how easily the water flows through.",
+          "file": "/assets/work/work-cooling.jpg", "width": 1200, "height": 900,
+          "alt": "A flat metal cooling plate cut open to show the water channels inside",
+          "caption": "A cooling plate, cut open."
+        },
+        {
+          "name": "A stand-in for the safety controller",
+          "text": "The safety controller stops the machine when something is wrong. We built an emulator that behaves like it, so the software can be tested without the real machine. I led the design of the mock-up.",
+          "file": "/assets/work/work-emulator.jpg", "width": 1200, "height": 900,
+          "alt": "A small industrial controller wired to a panel with switches and lamps, next to a laptop",
+          "caption": "Testing safety software at a desk."
+        }
+      ],
+      "also": "I also did the system engineering for a sensor assembly, designed a tool for gluing small parts, helped start the finite element and fluidics teams, and looked for partners and funding for new research."
+    },
+    {
+      "id": "vdl-etg",
+      "employer": "VDL ETG Technology & Development",
+      "role": "Lead mechanical engineer, 2020 to 2022",
+      "projects": [
+        {
+          "name": "Cables and hoses that move",
+          "text": "The moving parts of a chip-making machine are fed by flat bundles of cables and hoses. They have to bend in exactly the right shape without a kink. I led a small team that designed the tools to shape, clamp and assemble them.",
+          "file": "/assets/work/work-cables.jpg", "width": 1200, "height": 900,
+          "alt": "A flat bundle of white hoses bending in a smooth loop between two metal clamps",
+          "caption": "A flat bundle of hoses in its loop."
+        },
+        {
+          "name": "Moulds for the bends",
+          "text": "Each bend got its own mould or bending block. We took them from the first CAD model to finished tools on the shop floor, and checked them with the first real hoses.",
+          "file": "/assets/work/work-mould.jpg", "width": 1200, "height": 900,
+          "alt": "A grey metal mould with curved grooves and a white hose lying in one of them",
+          "caption": "A mould that sets the shape of a hose."
+        },
+        {
+          "name": "Springs for an optical part",
+          "text": "A flexure is a metal spring cut from one piece. These had to hold a small optical part and let it move a tiny bit in one direction only. I worked out the stiffness with short scripts and checked it with computer simulations.",
+          "file": "/assets/work/work-flexure.jpg", "width": 1200, "height": 900,
+          "alt": "A flat steel flexure with three slender arms and three mounting pads",
+          "caption": "A flexure with three arms."
+        },
+        {
+          "name": "Heat shields",
+          "text": "Thin water-cooled panels keep heat away from the most sensitive part of the machine. I worked on the heat, cooling water and bolt calculations, and on the reviews and drawings needed to have them made.",
+          "file": "/assets/work/work-shield.jpg", "width": 1200, "height": 900,
+          "alt": "A flat metal panel with a copper cooling pipe winding over it",
+          "caption": "A heat shield with its cooling pipe."
+        }
+      ],
+      "also": "I started there with a guide for mounting a heavy cabinet, and with a comparison of flexible bellows that keep forces away from a sensitive part."
+    }
+  ]
+}

@@ -103,6 +103,8 @@ HOME = {
     "home-pneuarmm": ("pneuarmm", (1200, 900)),
     "home-murab": ("murab_concept", (1200, 900)),
     "home-amirkabir": ("mcrobot", (1200, 900)),
+    **{f"work-{n}": (f"work/work-{n}", (1200, 900)) for n in
+       ("cables", "mould", "flexure", "shield", "tester", "cooling", "coupons", "emulator")},
 }
 
 
@@ -227,6 +229,7 @@ def main(wanted):
     for name, (target, size) in HOME.items():
         image = restyled(name, size) if not wanted or any(w in name for w in wanted) else None
         if image:
+            (ROOT / "assets" / target).parent.mkdir(exist_ok=True)
             image.save(ROOT / "assets" / f"{target}.jpg", quality=84, optimize=True, progressive=True)
 
 

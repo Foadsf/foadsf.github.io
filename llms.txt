@@ -28,6 +28,7 @@ Written as Foad S. Farimani or Dr. Foad S. Farimani. Handle: fsfarimani (GitHub:
 - Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator, IEEE ICRA, 2018: https://doi.org/10.1109/icra.2018.8462697
 
 ## Links
+- My work on chip-making machines at NTS and VDL ETG: https://foadsf.github.io/machines/
 - People I worked with: https://foadsf.github.io/collaborations/
 - https://github.com/Foadsf
 - https://www.linkedin.com/in/fsfarimani/
