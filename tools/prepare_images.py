@@ -2,6 +2,7 @@
 
 Originals live in _masters/ (not in git). Each recipe says which original is
 used and how it is framed, so every image can be rebuilt the same way.
+A retouched version in _masters/restyled/ with the same name is used instead.
 
     python tools/prepare_images.py            build all
     python tools/prepare_images.py zhi spoor  build only names containing these
@@ -15,6 +16,7 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parent.parent
 MASTERS = ROOT / "_masters"
 OUT = ROOT / "assets" / "collab"
+RESTYLED = MASTERS / "restyled"
 W, H = 1200, 900
 PAPER = (246, 243, 237)  # warm paper tone used behind drawings and CAD views
 
@@ -36,6 +38,7 @@ RECIPES = {
     "tim-slangen-3": ("photo", "slangen-rig", {"box": (0, 0.08, 1, 0.72)}),
     "roeland-heeres-1": ("photo", "heeres-height", {"box": (0, 0, 1, 0.86)}),
     "roeland-heeres-2": ("photo", "heeres-cylinders", {}),
+    "roeland-heeres-3": ("photo", "pneuact-inside", {}),
     "damian-gonzalez-gonzalez-1": ("photo", "gonzalez-bench", {"at": (0.62, 0.5)}),
     "damian-gonzalez-gonzalez-2": ("photo", "gonzalez-motor", {}),
     "ana-sofia-rafael-1": ("photo", "rafael-bench", {"at": (0.4, 0.5)}),
@@ -90,9 +93,19 @@ RECIPES = {
     "amirhossein-salimi-1": ("cad", "asalimi-geometry", {"fade": 0.025}),
     "amirhossein-salimi-2": ("cad", "asalimi-top", {"fade": 0.035}),
     "hashem-yousefi-1": ("photo", "yousefi-rig", {"at": (0.5, 0.36)}),
+    "mohammad-hossein-salimi-1": ("photo", "mohammad-hossein-salimi-1", {}),
+    "hosseinali-ramezanpour-chari-1": ("photo", "hosseinali-ramezanpour-chari-1", {}),
     "yasaman-ganji-1": ("photo", "ganji-needle", {}),
     "maida-ranjbar-1": ("dark", "ranjbar-detection", {}),
     "maida-ranjbar-2": ("dark", "ranjbar-markers", {}),
+}
+
+# homepage pictures: retouched version, file in assets/, size
+HOME = {
+    "home-pneuact": ("pneuact", (1200, 900)),
+    "home-pneuarmm": ("pneuarmm", (1200, 900)),
+    "home-murab": ("murab_concept", (1200, 900)),
+    "home-amirkabir": ("mcrobot", (1200, 900)),
 }
 
 
@@ -173,7 +186,15 @@ def stack(source, opt):
     return out
 
 
+def restyled(name, size):
+    hits = sorted(RESTYLED.glob(name + ".*"))
+    return ImageOps.fit(Image.open(hits[0]).convert("RGB"), size, Image.LANCZOS) if hits else None
+
+
 def build(name):
+    done = restyled(name, (W, H))
+    if done:
+        return done
     mode, source, opt = RECIPES[name]
     if mode == "stack":
         return stack(source, opt)
@@ -205,6 +226,11 @@ def main(wanted):
         if name.endswith("-1"):  # the picture on the overview card
             (OUT / "small").mkdir(exist_ok=True)
             image.resize((640, 480), Image.LANCZOS).save(OUT / "small" / f"{name}.jpg", quality=82, optimize=True, progressive=True)
+
+    for name, (target, size) in HOME.items():
+        image = restyled(name, size) if not wanted or any(w in name for w in wanted) else None
+        if image:
+            image.save(ROOT / "assets" / f"{target}.jpg", quality=84, optimize=True, progressive=True)
 
 
 if __name__ == "__main__":
