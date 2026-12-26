@@ -16,7 +16,7 @@ Written as Foad S. Farimani or Dr. Foad S. Farimani. Handle: fsfarimani (GitHub:
 ## Before
 - Lead mechanical engineer at VDL ETG Technology & Development, 2020 to 2022
 - PhD in surgical robotics, University of Twente. Made PneuAct, a 3D-printed air-powered stepper motor that works inside MRI scanners, and co-founded PneuRobotics
-- Worked on the European project MURAB (robot-assisted breast biopsy; helped write the proposal, deputy coordinator and interim project manager for a while), PneuARMM (robot arm for lung procedures) and PanoSurg (3D views from bladder endoscopy)
+- Worked on the European project MURAB (robot-assisted breast biopsy; co-wrote the proposal, deputy coordinator and interim project manager), PneuARMM (robot arm for lung procedures) and PanoSurg (3D views from bladder endoscopy)
 - Researcher at TU Eindhoven, 2012 to 2014, on the McRobot needle robot
 - MSc biomedical engineering, Amirkabir University of Technology, Tehran, 2009
 - BSc mechanical engineering, Sharif University of Technology, Tehran, 2006
