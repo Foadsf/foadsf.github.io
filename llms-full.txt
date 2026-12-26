@@ -153,11 +153,6 @@ BSc student, University of Twente, 2015. Head-controlled endoscope. Title: "Head
 In keyhole surgery an assistant usually holds the camera. Rob made a system where the surgeon wears a headset and steers the camera by looking around, with a foot switch to turn it on and off. We worked on it with heart surgeon Massimo Mariani, and Rob and I went to see one of the operations it was meant for.
 https://foadsf.github.io/collaborations/rob-kers/
 
-### Vincent Groenhuis
-MSc student, Embedded Systems, University of Twente, 2014. MRI-guided breast biopsy. Title: "Improving accuracy and efficiency in MRI-navigated breast biopsy".
-Vincent built a six-legged robot from plastic parts and air-driven steppers that lines up a biopsy needle inside an MRI scanner. I was one of his supervisors, though the work and the ideas were very much his own. He stayed for a PhD, and we kept working next to each other on MURAB and on student projects.
-https://foadsf.github.io/collaborations/vincent-groenhuis/
-
 ### Djarek van den Hoogen
 MSc student, TU Eindhoven, 2012 to 2013. McRobot. Title: "Conceptual Mechanism Design and Kinematic Analysis of an MRI Compatible Surgery Robot".
 There is very little room between a patient and the wall of an MRI scanner. Djarek designed a McRobot that fits there: three flexible legs that follow the body, and three ropes that tilt the needle. Because it sits on the patient, it moves along when they breathe.

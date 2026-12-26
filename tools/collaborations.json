@@ -155,7 +155,7 @@
       {"file": "robert-van-der-wal-1.jpg", "caption": "Steering McRobot with the joystick.", "alt": "Hand on a haptic joystick next to a small white robot"},
       {"file": "robert-van-der-wal-2.jpg", "caption": "McRobot on a torso model, with the joystick beside it.", "alt": "Small robot strapped to a white torso model"}
     ],
-    "with": "Jan Broenink, Jan Buitenweg and Vincent Groenhuis", "links": [], "source": "BSc thesis 027RAM2016"
+    "with": "Jan Broenink and Jan Buitenweg", "links": [], "source": "BSc thesis 027RAM2016"
   },
   {
     "slug": "mohamed-issa", "name": "Mohamed Issa", "role": "BSc student", "years": "2016", "place": "ram", "topic": "MURAB",
@@ -248,18 +248,6 @@
       {"file": "rob-kers-3.jpg", "caption": "What you see in the headset.", "alt": "Round camera view on black with status text"}
     ],
     "with": "Massimo Mariani", "links": [], "source": "BSc thesis, 2015, and dissertation Fig. C.5"
-  },
-  {
-    "slug": "vincent-groenhuis", "name": "Vincent Groenhuis", "role": "MSc student, Embedded Systems", "years": "2014", "place": "ram", "topic": "MRI-guided breast biopsy",
-    "title": "Improving accuracy and efficiency in MRI-navigated breast biopsy",
-    "card": "Built a 3D-printed biopsy robot driven by air.",
-    "body": ["Vincent built a six-legged robot from plastic parts and air-driven steppers that lines up a biopsy needle inside an MRI scanner. I was one of his supervisors, though the work and the ideas were very much his own.", "He stayed for a PhD, and we kept working next to each other on MURAB and on student projects."],
-    "figures": [
-      {"file": "vincent-groenhuis-1.jpg", "caption": "The biopsy robot.", "alt": "White printed robot with many blue air hoses"},
-      {"file": "vincent-groenhuis-2.jpg", "caption": "One of the air-driven steppers.", "alt": "Clear acrylic motor with blue hoses"},
-      {"file": "vincent-groenhuis-3.jpg", "caption": "A printed ball joint.", "alt": "Close-up of an amber printed ball joint"}
-    ],
-    "with": "Stefano Stramigioli, Vanessa Magnanimo, Guus Vrooijink and Abe van der Werf", "links": [], "source": "MSc thesis, November 2014"
   },
   {
     "slug": "djarek-van-den-hoogen", "name": "Djarek van den Hoogen", "role": "MSc student", "years": "2012 to 2013", "place": "tue", "topic": "McRobot",
