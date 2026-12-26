@@ -21,6 +21,7 @@ PAPER = (246, 243, 237)  # warm paper tone used behind drawings and CAD views
 # output name: (mode, original(s), options)
 #   photo    fill the frame    box=(left, top, right, bottom) fractions, at=(x, y) crop centre
 #   cad      drawing on white, placed on the paper tone
+#            white=level that counts as white, fade=soften the edges (fraction), erase=label areas to clear
 #   freecad  same, after removing the vertical gradient of the CAD viewport
 #   dark     whole image visible on its own dark background
 #   stack    two images above each other
@@ -29,7 +30,7 @@ RECIPES = {
     "rihards-belinskis-2": ("photo", "belinskis-boards", {}),
     "rihards-belinskis-3": ("cad", "belinskis-encoder", {}),
     "morteza-mojarradi-1": ("photo", "mojarradi-prototype", {}),
-    "morteza-mojarradi-2": ("cad", "mojarradi-v1", {}),
+    "morteza-mojarradi-2": ("cad", "mojarradi-v1", {"erase": [(0.3667, 0.1120, 0.4983, 0.1509), (0.4000, 0.1462, 0.4267, 0.2134), (0.4267, 0.1462, 0.4583, 0.1922), (0.1942, 0.5259, 0.3283, 0.6439), (0.3900, 0.4210, 0.4208, 0.4788), (0.4208, 0.4104, 0.5358, 0.4788), (0.3000, 0.6840, 0.5000, 0.7689), (0.8317, 0.5590, 1.0000, 0.5967), (0.8317, 0.5967, 1.0000, 0.6392)]}),
     "tim-slangen-1": ("photo", "slangen-pneuact2", {}),
     "tim-slangen-2": ("photo", "slangen-cnc", {}),
     "tim-slangen-3": ("photo", "slangen-rig", {"box": (0, 0.08, 1, 0.72)}),
@@ -41,7 +42,7 @@ RECIPES = {
     "ana-sofia-rafael-2": ("cad", "rafael-wiring", {}),
     "atakan-zeybek-1": ("photo", "zeybek-cage-cad", {}),
     "atakan-zeybek-2": ("photo", "zeybek-cage", {"at": (0.5, 0.55)}),
-    "atakan-zeybek-3": ("cad", "zeybek-chamber", {}),
+    "atakan-zeybek-3": ("photo", "zeybek-chamber-restyled", {}),
     "ayhan-alp-aydeniz-1": ("stack", ("aydeniz-map-before", "aydeniz-map-after"), {"box": (0.08, 0.1, 0.87, 0.97), "bg": (0, 0, 0)}),
     "ayhan-alp-aydeniz-2": ("stack", ("aydeniz-sem-before", "aydeniz-sem-after"), {"box": (0, 0.14, 1, 0.86), "fill": True}),
     "ayhan-alp-aydeniz-3": ("photo", "aydeniz-filter", {"at": (0.5, 0.45)}),
@@ -66,8 +67,8 @@ RECIPES = {
     "dinah-kleiboer-2": ("cad", "kleiboer-cad", {}),
     "dinah-kleiboer-3": ("photo", "kleiboer-bench", {}),
     "soheila-rouhidehkordi-1": ("cad", "roohi-bladder", {}),
-    "gerjanne-dekker-1": ("freecad", "dekker-cad", {}),
-    "gerjanne-dekker-2": ("freecad", "dekker-drone", {}),
+    "gerjanne-dekker-1": ("cad", "dekker-cad", {"white": 222}),
+    "gerjanne-dekker-2": ("cad", "dekker-drone", {"white": 222}),
     "gerjanne-dekker-3": ("photo", "dekker-joint", {}),
     "xiaolong-zhi-1": ("photo", "zhi-mcrobot", {}),
     "xiaolong-zhi-2": ("photo", "zhi-motor", {}),
@@ -86,8 +87,8 @@ RECIPES = {
     "jeroen-graafmans-3": ("cad", "graafmans-fea", {}),
     "siamak-hajizadeh-farkoush-1": ("photo", "farkoush-prototype", {"box": (0, 0, 0.569, 1)}),
     "siamak-hajizadeh-farkoush-2": ("photo", "farkoush-worn", {}),
-    "amirhossein-salimi-1": ("cad", "asalimi-geometry", {}),
-    "amirhossein-salimi-2": ("cad", "asalimi-top", {}),
+    "amirhossein-salimi-1": ("cad", "asalimi-geometry", {"fade": 0.025}),
+    "amirhossein-salimi-2": ("cad", "asalimi-top", {"fade": 0.035}),
     "hashem-yousefi-1": ("photo", "yousefi-rig", {"at": (0.5, 0.36)}),
     "yasaman-ganji-1": ("photo", "ganji-needle", {}),
     "maida-ranjbar-1": ("dark", "ranjbar-detection", {}),
@@ -145,6 +146,15 @@ def drop_gradient(im):
     return Image.fromarray((255 * (1 - alpha) + a * alpha).round().astype("uint8"))
 
 
+def soften_edges(im, part):
+    a = np.asarray(im).astype(float)
+    h, w, _ = a.shape
+    x = np.minimum(np.arange(w), np.arange(w)[::-1]) / (part * w)
+    y = np.minimum(np.arange(h), np.arange(h)[::-1]) / (part * h)
+    keep = np.clip(np.minimum(x[None, :], y[:, None]), 0, 1)[..., None]
+    return Image.fromarray((255 * (1 - keep) + a * keep).round().astype("uint8"))
+
+
 def stack(source, opt):
     ims = [crop(load(s), opt.get("box")) for s in source]
     fill = opt.get("fill")
@@ -176,6 +186,12 @@ def build(name):
         return centred(contain(im, W, H), opt.get("bg", tuple(int(v) for v in corner)))
     if mode == "freecad":
         im = drop_gradient(im)
+    for box in opt.get("erase", ()):
+        im.paste("white", tuple(round(v * n) for v, n in zip(box, im.size * 2)))
+    if opt.get("white"):
+        im = im.point(lambda v: min(255, round(v * 255 / opt["white"])))
+    if opt.get("fade"):
+        im = soften_edges(im, opt["fade"])
     return on_paper(centred(contain(trim(im), W * 0.84, H * 0.82), "white"))
 
 

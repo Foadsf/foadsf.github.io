@@ -18,7 +18,7 @@
     "body": ["We hired Morteza for PneuARMM, a robot arm that positions a needle for lung procedures inside an MRI scanner. He designed and built the mechanics: the parallelogram arm, the joints and the mounting.", "He is also a co-author of our PneuAct-II paper."],
     "figures": [
       {"file": "morteza-mojarradi-1.jpg", "caption": "The first PneuARMM prototype on the bench.", "alt": "Acrylic robot arm prototype with air hoses on a desk"},
-      {"file": "morteza-mojarradi-2.jpg", "caption": "The mechanical design, with the needle guide on the left.", "alt": "CAD view of the PneuARMM arm with labelled parts"}
+      {"file": "morteza-mojarradi-2.jpg", "caption": "The mechanical design, with the needle guide on the left.", "alt": "CAD view of the PneuARMM arm on its base plate"}
     ],
     "links": [{"label": "PneuAct-II paper", "url": "https://doi.org/10.1109/lra.2020.2974652"}], "source": "PneuARMM project files and dissertation appendix"
   },
@@ -75,7 +75,7 @@
     "figures": [
       {"file": "atakan-zeybek-1.jpg", "caption": "Design of the thermal cage.", "alt": "CAD view of a glass cage with an aluminium frame"},
       {"file": "atakan-zeybek-2.jpg", "caption": "The cage in the lab.", "alt": "Glass cage with aluminium frame and a copper coil inside"},
-      {"file": "atakan-zeybek-3.jpg", "caption": "His design for the acetone chamber.", "alt": "Grey box-shaped chamber with an open lid"}
+      {"file": "atakan-zeybek-3.jpg", "caption": "His design for the acetone chamber, re-rendered.", "alt": "Grey box-shaped chamber with an open lid"}
     ],
     "with": "Mert Kaya", "links": [], "source": "Internship report, 2018, and dissertation Fig. D.6"
   },
@@ -242,7 +242,7 @@
     "card": "Let a surgeon steer the endoscope by moving their head.",
     "body": ["In keyhole surgery an assistant usually holds the camera. Rob made a system where the surgeon wears a headset and steers the camera by looking around, with a foot switch to turn it on and off.", "We worked on it with heart surgeon Massimo Mariani, and Rob and I went to see one of the operations it was meant for."],
     "figures": [
-      {"file": "rob-kers-1.jpg", "caption": "The idea: headset, foot switch and a steerable endoscope.", "alt": "Illustration of a mannequin surgeon with a headset beside an endoscopy trolley"},
+      {"file": "rob-kers-1.jpg", "caption": "The idea, redrawn: headset, foot switch and a steerable endoscope.", "alt": "Illustration of a mannequin surgeon with a headset beside an endoscopy trolley"},
       {"file": "rob-kers-2.jpg", "caption": "The small camera robot Rob used for testing.", "alt": "Small two-axis robot made of servo motors"},
       {"file": "rob-kers-3.jpg", "caption": "What you see in the headset.", "alt": "Round camera view on black with status text"}
     ],
