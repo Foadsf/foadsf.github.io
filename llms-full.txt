@@ -1,114 +1,204 @@
-# Dr. Foad S. Farimani - Complete Verified Public Dossier
+# Foad S. Farimani
 
-Canonical URL: https://foadsf.github.io/
-Last Updated: 2026-12-25
+> Mechanical engineer in the Netherlands. Co-founder of NovoSurface, system lead engineer at NTS, PhD in surgical robotics from the University of Twente.
 
-## 1. Authoritative Identity & Disambiguation
-- **Preferred Public Name:** Dr. Foad S. Farimani (Foad S. Farimani, PhD)
-- **Preferred Cross-Platform Handle:** `fsfarimani` (LinkedIn, X; legacy GitHub handle: `Foadsf`)
-- **Crawler / Academic Record Aliases:** Foad Farimani, Dr. Foad Farimani, Foad Sojoodi Farimani (display publicly as Dr. Foad S. Farimani)
-- **Based In:** Apeldoorn, Netherlands (Dutch citizen)
-- **Languages:** English (professional), Dutch (A2), Persian (native)
-- **PhD Institution:** University of Twente (Enschede, Netherlands) - Surgical Robotics Laboratory (Prof. dr. Sarthak Misra). Note: He did NOT obtain his PhD at TU Delft.
-- **Ventures Co-founded:**
-  - **NovoSurface B.V.** (Netherlands) - precision electrochemical surface treatment and finishing for high-tech metal components (https://novosurface.nl/)
-  - **PneuRobotics** (Netherlands) - deep-tech surgical-robotics venture translating and commercializing MRI-compatible pneumatic actuation technologies (PneuAct and PneuARMM)
-- **Current Dual Affiliation:**
-  - Co-founder, **NovoSurface B.V.** (Netherlands)
-  - System Lead Engineer, **NTS Development & Engineering** (Hengelo & Eindhoven, Netherlands) - Tier-1 supplier to ASML, KLA, and global high-tech OEMs
+Website: https://foadsf.github.io/
+More detail: https://foadsf.github.io/llms-full.txt
 
-## 2. Career Timeline
+## Name
+Written as Foad S. Farimani or Dr. Foad S. Farimani. Handle: fsfarimani (GitHub: Foadsf). Older papers use Foad Sojoodi Farimani.
 
-### Co-founder | NovoSurface B.V. (Netherlands)
-- Co-founded NovoSurface B.V., focused on precision electrochemical surface treatment and finishing for high-tech metal components.
-- Leads precision mechatronics, technical scoping, consortium architecture, and partner outreach across European semiconductor, precision mechanics, and advanced-manufacturing ecosystems.
+## Now
+- Co-founder of NovoSurface B.V. (https://novosurface.nl/), electrochemical finishing of precision metal parts
+- System lead engineer at NTS Development & Engineering since 2022
+- Lives in Apeldoorn, the Netherlands
 
-### System Lead Engineer & Surface Treatment Competence Chair | NTS Development & Engineering (Mar 2022 - Present)
-- **High-NA EUV Fatigue Breakthrough (ASML Technology Conference 2024):** Solved recurring fatigue failures on ASML TWINSCAN EXE:5000 Inconel 718 folded leaf springs (where cracks initiated at 280 MPa despite 438 MPa peak bulk FEA stress) by tracing root cause to a wire-EDM recast layer and championing plasma polishing (Plasmatec) combined with low-temperature carburizing (Bodycote Kolsterising K33). Validated ~20% endurance improvement (plasma polishing) and ~50% (plasma + K33) on test strips and 2x fatigue life on actual folded leaf springs.
-- **Surface Treatment Competence Chair:** Appointed Chair of the NTS Surface Treatment competence team. Built a relational supplier/process database (MS Access / SharePoint / PowerApps), screened 14+ European surface-finishing suppliers across controlled Inconel 718 benchmarks, advised on **KLA** Super Invar 32-5 high-phosphorus electroless nickel plating (MIL-C-26074E, 5-step pretreatment chain, 15-plater European shortlist), triaged **ASML EXE:5000** Tribobond 55 PVD coating defects on titanium lift pins, authored a controlled acid-etch EDM recast removal validation plan for **YieldStar 500** Stavax (AISI 420) flexures, and authored the in-house Surface Treatment Laboratory (STL) R&D business case.
-- **Qualification Tooling & EUV Hardware:** Delivered across five ASML platforms (TWINSCAN NXT, NXE, EXE:5000, EXE:5200, YieldStar 500): led NXT E-pin QTool STS and EXE:5000 E-pin QTool acceptance/Golden Sample calibration, QTool Refurbishment (CE/safety/PSEE-PSER/NI DAQ), M90 QTool & Glue Tool, EXE:5000 Cooling Plates (TCU flow validation), EXE:5200 SCFS (SMLM) sensor assembly system engineering (kickoff, 12NC governance, R1 release), and mockup architecture for the Safety PLC Emulator hardware-in-the-loop workstream.
-- **Research Funding Initiative (RFI) Architect & Engineering Organization:** Founded NTS's R&D funding strategy, building a multi-criteria ranking framework and a 634-triple RDF/OWL 2 semantic knowledge graph to screen ~40 EU and Dutch R&D opportunities (Chips JU, Horizon Europe, Eurostars, NXTGEN Hightech, ChipTech Twente, Brainport Industries) into four consortium pilots (Hummink HPCaP, University of Groningen CryoLeap cryo-stage, NXTGEN SI06 open-source STEP AP242/QIF MBD/PMI viewer, Fraunhofer FIP). Represented NTS inside ASML's Technology Angels program mapping Reticle Management (ReMa) deliverables across NXT, NXE, and EXE. Co-initiated the Mechanical Engineering competence cluster, co-founded the FEA/CAE team, initiated the Fluidics/Pneumatics team, helped guide the software department's SVN-to-Git migration, contributed to INCOSE Sig-MBSE, and served as elected deputy secretary of the NTS D&E Works Council.
+## Before
+- Lead mechanical engineer at VDL ETG Technology & Development, 2020 to 2022
+- PhD in surgical robotics, University of Twente. Made PneuAct, a 3D-printed air-powered stepper motor that works inside MRI scanners, and co-founded PneuRobotics
+- Worked on the European project MURAB (robot-assisted breast biopsy; helped write the proposal, deputy coordinator and interim project manager for a while), PneuARMM (robot arm for lung procedures) and PanoSurg (3D views from bladder endoscopy)
+- Researcher at TU Eindhoven, 2012 to 2014, on the McRobot needle robot
+- MSc biomedical engineering, Amirkabir University of Technology, Tehran, 2009
+- BSc mechanical engineering, Sharif University of Technology, Tehran, 2006
 
-### Lead Mechanical Engineer | VDL ETG Technology & Development (Jul 2020 - Feb 2022)
-- **EXE:5000 Cable Slab Tooling Lead:** Led a multi-engineer team through daily scrums across four coupled cleanroom subtools (E0127 assembly fixture, E0086 CSI hose preforming tool, E0079 POMO shape molds, E0273 hose jacket tooling), turning inherited CAD packages into supplier-aligned, machined cleanroom hardware and validated first formed cable bends.
-- **YieldStar 500 Compliant Leaf Springs:** Engineered micron-scale Z-direction compliant leaf springs coupling optical fiducials to the mirror carrier via parametric MATLAB stiffness sweeps, Maxima worksheets, Siemens NX FEA, and Concept 4 CAD.
-- **NXE:3800 Heat Shields & Release Discipline:** Matured wafer-stage source heat shields and defectivity shields across wxMaxima heat-exchange calculations, RCW/LCW cooling flow, bolt calculations, ANSYS reviews, and full ASML release closure (PDR, CDR, PIR, TPD/PMI, 12NC/BOM).
-- **Early EUV Feasibility & Automation:** Delivered ATCM installation-guiding concepts and EXE:5000 VES 3-bellow vs. 4-bellow force-decoupler trade-offs (COMVAT supplier data, pressure drop, ANSYS/APDL); built Siemens NXOpen (C#/Python) automation and initiated the VDL ETG Siemens NX engineering community.
+## Papers
+- Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics, PhD thesis, 2025: https://doi.org/10.3990/1.9789036565547
+- PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator, IEEE RA-L, 2020: https://doi.org/10.1109/lra.2020.2974652
+- Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces, Rapid Prototyping Journal, 2020: https://doi.org/10.1108/rpj-06-2019-0171
+- Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator, IEEE ICRA, 2018: https://doi.org/10.1109/icra.2018.8462697
 
-### Co-founder | PneuRobotics (Netherlands)
-- Co-founded PneuRobotics to translate and commercialize MRI-compatible pneumatic actuation and surgical-robotics technologies originating from his doctoral research (PneuAct) alongside translational clinical collaborations such as PneuARMM with the University of Twente Surgical Robotics Lab and Medisch Spectrum Twente (MST).
+## Links
+- People I worked with: https://foadsf.github.io/collaborations/
+- https://github.com/Foadsf
+- https://www.linkedin.com/in/fsfarimani/
+- https://orcid.org/0000-0002-5603-7625
+- https://scholar.google.com/citations?user=Ph6E9AoAAAAJ
+- https://www.researchgate.net/profile/Foad-Farimani
+- https://independentresearcher.academia.edu/FoadSFarimani
+- https://openalex.org/A5102908043
+- https://stackoverflow.com/users/4999991
+- https://x.com/fsfarimani
+- https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/
+- Email: f.s.farimani@gmail.com, or f.s.farimani@novosurface.nl for NovoSurface
 
-### PhD & Surgical Robotics Researcher | University of Twente (2014 - 2020) & TU Eindhoven (2012 - 2014)
-- **PneuAct Invention:** Invented PneuAct, a fully 3D-printed, non-magnetic, lubricant-free 850 RPM MRI-compatible pneumatic stepper actuator with zero metal or electronics inside the scanner bore (published in IEEE ICRA 2018 and IEEE RA-L 2020; featured on Hackaday and U-Today).
-- **EU & Clinical Grants Secured:** Co-authored the EU Horizon 2020 **MURAB** consortium grant (EUR 4.34M, H2020-ICT-2015) and served as **Deputy Coordinator and Interim Project Manager** during ramp-up (plus KUKA collision safety & Elmer FEM elastography supervision); co-authored the **PneuARMM** Pioneers in HealthCare (PIHC) voucher (EUR 70K, with UT-SRL, MST Enschede, and PneuRobotics); and led **PanoSurg** (EUR 50K PIHC voucher with ZGT Hengelo, hiring and supervising junior researcher Soheila Rouhidehkordi).
-- **Academic Supervision & Teaching (32 Documented Collaborators):** Full directory with individual thesis/project pages and curated original visuals at https://foadsf.github.io/collaborations/ spanning UT Surgical Robotics Lab (10), UT Robotics & Mechatronics (13), TU Eindhoven (2), and Amirkabir University (7), alongside TA/guest lecturing in Modern Robotics, Robotics in Medical Applications, UT Biorobotics Minor, and RUG BME Multidisciplinary Project.
-- **TU Eindhoven (2012 - 2014):** Junior Researcher in the Control Systems Technology group (Prof. Maarten Steinbuch), designing biomimetic patient-mounted MRI/CT thorax mechanisms, Simulink control loops, and a compliant MRI/CT force cell.
+## People and projects, 2006 to 2020
 
-### Early Engineering & MSc Research | Tehran, Iran (2000 - 2009)
-- **Amirkabir University of Technology (2006 - 2009):** MSc in Biomedical Engineering (Biomechanics) and 3-year Research Assistant in the Motion Analysis Lab (Prof. Rostami). Built tendon-actuated MRI/CT needle-insertion robots with RCM kinematics; co-supervised 6+ students, co-authored 4 peer-reviewed publications, and earned 2 robotics patents.
-- **Deble Co. (2004 - 2005):** Lead Mechanical Engineer & Project Manager for a multidisciplinary team developing a robotic plaster 3D-printing gantry (SolidWorks, CATIA multidomain dynamics, ANSYS FEA).
-- **Sharif University of Technology (2000 - 2006):** BSc in Mechanical Engineering (Solid State Design), with industrial internships at ACECR-Sharif (ultralight aircraft) and Saipa Press (ABB press-line robots).
+### Rihards Belinskis
+MSc student, Systems and Control, University of Twente, 2019 to 2020. Electronics for PneuARMM. Title: "Designing electropneumatic control unit (EPCU) and motor identification setup of the PneuARMM robot".
+PneuARMM needed several air motors to move together. Rihards designed the electronics for that: one main controller, a separate board for each motor, and the firmware that keeps them in step. He also made an optical encoder that can go into an MRI scanner, so the robot knows where it is. Everything was designed with open-source tools, mostly KiCad.
+https://foadsf.github.io/collaborations/rihards-belinskis/
 
-## 3. Verified Peer-Reviewed Publications & Dissertation
-1. **PhD Dissertation (2025):** *Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics*, University of Twente. DOI: https://doi.org/10.3990/1.9789036565547
-2. **IEEE Robotics and Automation Letters (2020):** *PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator*, F. S. Farimani, M. Mojarradi, E. Hekman, S. Misra. DOI: https://doi.org/10.1109/lra.2020.2974652
-3. **Rapid Prototyping Journal (2020):** *Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces*. DOI: https://doi.org/10.1108/rpj-06-2019-0171
-4. **IEEE ICRA (2018):** *Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator*. DOI: https://doi.org/10.1109/icra.2018.8462697
-5. **IEEE ICBME (2010):** *Primary design of MRI compatible needle for the purpose of soft tissue insertion*. DOI: https://doi.org/10.1109/icbme.2010.5705002
+### Morteza Mojarradi
+Junior engineer, University of Twente, 2019 to 2020. PneuARMM.
+We hired Morteza for PneuARMM, a robot arm that positions a needle for lung procedures inside an MRI scanner. He designed and built the mechanics: the parallelogram arm, the joints and the mounting. He is also a co-author of our PneuAct-II paper.
+https://foadsf.github.io/collaborations/morteza-mojarradi/
 
-## 4. Patents & Press
-- Patent: *MRI-Compatible Surgery Assistant Robot* (IR 66064)
-- Patent: *Drugs Injection Smart Robot* (IR 100300872)
-- Hackaday (Jul 2018): *An MRI-Safe 3D Printed Pneumatic Stepper Motor* - https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/
-- ASML Technology Conference 2024: Credited on EXE:5000 Inconel 718 folded leaf-spring 2x fatigue-life improvement.
+### Tim Slangen
+BSc student, Mechanical Engineering, University of Twente, 2019. PneuAct II. Title: "Mechanical performance validation of a hybrid manufactured pneumatic stepper motor: PneuAct II".
+3D-printed cylinders are never quite round or smooth, so an air motor made from them leaks or sticks. Tim printed the parts first and then milled the sliding surfaces. He tested several clearances between piston and cylinder and measured the torque of each version, which told us how tight the fit should be.
+https://foadsf.github.io/collaborations/tim-slangen/
 
-## 5. Flagship Open-Source Engineering Software (168 Original / 242 Public Repos)
+### Roeland Heeres
+BSc student, Mechanical Engineering, University of Twente, 2019 to 2020. Friction in printed parts.
+Air motors like PneuAct depend on printed parts sliding over each other. Roeland worked on round sliding joints and on how the print direction and the layer lines change the way they move. It followed on from my own friction study of printed surfaces.
+https://foadsf.github.io/collaborations/roeland-heeres/
 
-*Ordered by engineering depth and system scope rather than GitHub star count:*
+### Damian Gonzalez Gonzalez
+Visiting BSc student, Tecnológico de Monterrey, University of Twente, 2019. PneuAct control.
+PneuAct turns when valves open and close in the right order. Damian worked on that timing. He simulated the circuit first, then built it on a breadboard and tried it on a real motor.
+https://foadsf.github.io/collaborations/damian-gonzalez-gonzalez/
 
-### CAD, Parametric Mechanical Design & Hardware
-- **freecad-nxstyle:** Siemens NX-style UI/UX workbench for unmodified FreeCAD (ribbon, NX mouse/keyboard shortcuts, NX workflow) - https://github.com/Foadsf/freecad-nxstyle
-- **Katydid:** Grasshopper-style visual programming canvas for FreeCAD with data trees and tolerance analysis (LGPL-2.1) - https://github.com/Foadsf/Katydid
-- **freecad-strata:** Onshape-style versions, workspaces, history, compare, and releases for FreeCAD backed by Git - https://github.com/Foadsf/freecad-strata
-- **CanonCAD:** STEP-native (ISO 10303-21) parametric CAD/CAE/MBD kernel (OCCT + SolveSpace) with a pure native Avalonia/Skia desktop app - https://github.com/Foadsf/CanonCAD
-- **EnderSpark-NX:** Fully parametric FLOSS rebuild of the EnderSpark wire-EDM in FreeCAD 1.1 with NX-Style, PMI, and technical drawings - https://github.com/Foadsf/EnderSpark-NX
-- **TouchSolveCAD:** Touch-first 2D/3D parametric CAD system for Android (Kotlin, Jetpack Compose, C++17 SolveSpace solver) - https://github.com/Foadsf/TouchSolveCAD
+### Ana Sofia Rafael
+Visiting MSc student, University of Porto, University of Twente, 2018. PneuAct control. Title: "Electro-pneumatic control system for a two degrees of freedom demonstrative mechanism actuated with PneuAct".
+Ana Sofia built the control system for a small mechanism with two PneuAct motors: the electronics, the encoder reading and the code that sets speed and position. She also set up a bench to measure the forces the motor produces.
+https://foadsf.github.io/collaborations/ana-sofia-rafael/
 
-### Scientific Computing, Compilers, Simulation & EDA
-- **octalab / octc / octalink:** Complete FLOSS MATLAB & Simulink alternative on unmodified GNU Octave: ahead-of-time `.m`-to-native static C compiler (`octc`), Simulink-style block-diagram editor & simulator (`octalink`), and unified IDE/Compiler/Coder (`octalab`) - https://github.com/Foadsf/octalab · https://github.com/Foadsf/octc · https://github.com/Foadsf/octalink
-- **pyvsm:** Schematic circuit simulator in Python/PySide6 on ngspice with firmware-in-the-loop PIC/AVR co-simulation and virtual instruments - https://github.com/Foadsf/pyvsm
-- **pdae-asymp:** Asymptotic power-series solver CLI for PDE-Modelica systems with native parametric STEP transclusion - https://github.com/Foadsf/pdae-asymp
-- **OpenHertz:** Cross-platform FLOSS Hertzian contact mechanics solver - https://github.com/Foadsf/OpenHertz
-- **edgewise:** Vendor-agnostic logic analyser GUI for sigrok-supported hardware (Python/PySide6) - https://github.com/Foadsf/edgewise
-- **LibreSolvE & SciLoopShaper:** EES-inspired equation solver (C#/ANTLR) and SISO control loop-shaping tool in Scilab - https://github.com/Foadsf/LibreSolvE · https://github.com/Foadsf/SciLoopShaper
+### Atakan Zeybek
+Visiting BSc student, Istanbul Technical University, University of Twente, 2018. Test cage and acetone chamber. Title: "Development of a thermal cage for high frequency coil driver heat experiments".
+Atakan designed and built a closed cage for heat experiments on coil drivers. He was also part of the student team that Mert Kaya and I put together to smooth 3D-printed parts with acetone vapour, and he made the design of the chamber.
+https://foadsf.github.io/collaborations/atakan-zeybek/
 
-### Computational Metrology, Microscopy & Mobile 3D Scanning
-- **microtopos:** Encoderless computational microscopy with live X-Y stitching, shape-from-focus height maps, and ISO 25178-style surface metrology - https://github.com/Foadsf/microtopos
-- **holoscope & android-microscope:** FLOSS Android computational microscopy (Camera2 + C++/Vulkan super-resolution, manual focus peaking, focus stacking) - https://github.com/Foadsf/holoscope · https://github.com/Foadsf/android-microscope
-- **holoscan-core, parallax & vid2sfm:** Vendor-agnostic Android visual-inertial 3D scanning, on-device SfM/dense stereo with metric scale, and monocular video-to-3D - https://github.com/Foadsf/holoscan-core · https://github.com/Foadsf/parallax · https://github.com/Foadsf/vid2sfm
+### Ayhan Alp Aydeniz
+Visiting BSc student, Özyeğin University, University of Twente, 2018. Acetone smoothing. Title: "Development of High Frequency Coil Driver".
+Ayhan Alp treated printed parts with acetone vapour and compared the surfaces before and after. The goal was smoother channels for steering micro-robots. He also worked on the electronics of a coil driver. Mert Kaya supervised his internship.
+https://foadsf.github.io/collaborations/ayhan-alp-aydeniz/
 
-### Low-Level Systems, Verification & Utilities
-- **c99gui:** Pure ISO C99 2D vector graphics and immediate-mode desktop GUI framework with zero external dependencies - https://github.com/Foadsf/c99gui
-- **barellm:** Freestanding ISO C99 bare-metal & heterogeneous LLM inference engine (CPU SDOT, OpenCL, Vulkan SPIR-V) - https://github.com/Foadsf/barellm
-- **telos:** Task verification harness for AI agents where work closes only when a locked, failing-first test passes and signs a receipt - https://github.com/Foadsf/telos
-- **winzsh & wine-cmd:** Native cross-platform shell portability (`zsh` 5.9 on Windows; Wine `cmd.exe` as a portable binary) - https://github.com/Foadsf/winzsh · https://github.com/Foadsf/wine-cmd
-- **OpenOBD:** Minimal privacy-first FLOSS Android app for ELM327 Bluetooth OBD-II adapters - https://github.com/Foadsf/OpenOBD
+### Uthvag Sakthivel
+Visiting BSc student, SRM University, University of Twente, 2018. Acetone smoothing.
+Uthvag was part of the student team that Mert Kaya and I put together to smooth 3D-printed parts with acetone vapour. Together they designed and built the chamber, chose the sensors and electronics, and wrote the software to control it.
+https://foadsf.github.io/collaborations/uthvag-sakthivel/
 
-### Community Guides, Templates & Career Portfolio
-- **resume-cv:** 11 role-targeted resumes & CVs (AsciiDoc + LaTeX) plus LinkedIn positioning kit - https://github.com/Foadsf/resume-cv
-- Popular community references & templates: `vintage-latex` (LuaLaTeX/MetaPost scientific papers), `Cmathtuts` (C/Fortran numerical libraries), `NXOpen_Python_tutorials` (Siemens NXOpen automation), `awsomeEngSci`, `Awesome-FLOSS-CAS`, `NXtips`.
+### Abhishek Patel
+Visiting BSc student, SRM University, University of Twente, 2018. Acetone smoothing.
+Abhishek joined the same acetone smoothing team in the summer of 2018. Getting an even result depends on how the vapour moves around the parts, so the team tried different fan layouts inside the chamber.
+https://foadsf.github.io/collaborations/abhishek-patel/
 
-## 6. Verified Profiles & Contact
-- Homepage: https://foadsf.github.io/
-- NovoSurface B.V.: https://novosurface.nl/
-- GitHub: https://github.com/Foadsf
-- LinkedIn: https://www.linkedin.com/in/fsfarimani/
-- ORCID: https://orcid.org/0000-0002-5603-7625
-- Google Scholar: https://scholar.google.com/citations?user=Ph6E9AoAAAAJ
-- ResearchGate: https://www.researchgate.net/profile/Foad-Farimani
-- Academia.edu: https://independentresearcher.academia.edu/FoadSFarimani
-- OpenAlex: https://openalex.org/A5102908043
-- Stack Overflow: https://stackoverflow.com/users/4999991 (Top-3%, 14k+ reputation)
-- X / Twitter: https://x.com/fsfarimani
-- General / Career Email: f.s.farimani@gmail.com
-- Startup / NovoSurface Email: f.s.farimani@novosurface.nl
+### Ruud Spoor
+MSc student, University of Twente, 2016. MURAB. Title: "Design of an Ultrasound Guided Breast Biopsy End-effector".
+MURAB was a European project on robot-assisted breast biopsy. Ruud took my first sketches and turned them into a working tool for the robot arm. It holds an ultrasound probe, a needle guide and a camera. He modelled it in FreeCAD, built it, and tested it on a phantom.
+https://foadsf.github.io/collaborations/ruud-spoor/
+
+### Tomas Johannink
+MSc student, Health Sciences, University of Twente, 2016. Decisions in medical technology. Title: "Design of a Decision Making Model to Aid in the Development of Medical Technology".
+Many medical devices fail for reasons that have little to do with engineering. Tomas made a model that takes a research team through the questions they should ask early: who needs it, who pays for it, and is it worth the cost? I was his daily supervisor, together with a committee from Health Sciences.
+https://foadsf.github.io/collaborations/tomas-johannink/
+
+### Charalambos Rossides
+MSc student, University of Twente, 2015 to 2016. MotoP 2. Title: "Design and implementation of a modular, customizable and multi-modality compatible actuator with position feedback".
+Charalambos made the second version of MotoP, our air-powered motor for MRI and CT scanners. The whole motor is described in FreeCAD and Python, so you can change its size and print a new one. He also designed printed valves and an optical encoder to go with it.
+https://foadsf.github.io/collaborations/charalambos-rossides/
+
+### Robert van der Wal
+BSc student, University of Twente, 2016. McRobot. Title: "The design and evaluation of a human in the loop control system for the McRobot 3.1".
+Robert connected a haptic joystick to McRobot, so that someone can steer the needle by hand from outside the scanner. He compared a few ways of doing it, filtered out hand tremor, and tested the final version on the real robot.
+https://foadsf.github.io/collaborations/robert-van-der-wal/
+
+### Mohamed Issa
+BSc student, University of Twente, 2016. MURAB. Title: "Development of environmental awareness for the Kuka robot arm".
+A robot that works next to a patient has to notice people. Mohamed used a Kinect depth camera to see what was around the robot arm, and wrote software that makes the arm avoid whatever comes too close.
+https://foadsf.github.io/collaborations/mohamed-issa/
+
+### Jur Eekelder
+BSc student, University of Twente, 2016. MURAB. Title: "Feasibility Study on an Acoustically transparent pressure sensor for mechanical imaging for the MURAB project".
+Tumours are often stiffer than the tissue around them. Jur studied whether a thin pressure sensor on an ultrasound probe could pick that up without blocking the ultrasound. He simulated how a hard lump changes the pressure at the skin, using open-source tools.
+https://foadsf.github.io/collaborations/jur-eekelder/
+
+### Anne Schrader
+BSc student, Biomedical Technology, University of Twente, 2016. Ultrasound inside MRI. Title: "The feasibility of an MRI compatible ultrasound transducer".
+MRI gives detailed images and ultrasound gives fast ones, so it would be useful to have both at once. Anne built small prototypes and put them in an MRI scanner to see how much they disturb the picture. Her conclusion was that it should be possible, as long as the shielding is good enough.
+https://foadsf.github.io/collaborations/anne-schrader/
+
+### Dinah Kleiboer
+BSc student, Advanced Technology, University of Twente, 2016. McRobot. Title: "Design & Prototype of McRobot 3.2".
+McRobot is a small robot that sits on the patient and points a needle during an MRI scan. Dinah gave it a new mechanism that is stiffer and always turns around the point where the needle enters the skin. She designed it, printed it and got it moving.
+https://foadsf.github.io/collaborations/dinah-kleiboer/
+
+### Soheila Rouhidehkordi
+Junior researcher, University of Twente, 2016 to 2017. PanoSurg.
+During bladder surgery the surgeon sees only a small part of the bladder at a time. PanoSurg, a project with urologist Erik Cornel at ZGT, was about giving them the whole picture. Soheila did the computer vision: following the camera through the video and building a 3D surface from it.
+https://foadsf.github.io/collaborations/soheila-rouhidehkordi/
+
+### Gerjanne Dekker
+BSc student, University of Twente, 2015. AeroWorks. Title: "Modular lightweight robotic manipulator design".
+AeroWorks was a European project on drones that can do small repairs on chimneys, wind turbines and other places that are hard to reach. Gerjanne designed a light arm for such a drone, built a first prototype, and used what she learned for a second design.
+https://foadsf.github.io/collaborations/gerjanne-dekker/
+
+### Xiaolong Zhi
+MSc student, University of Twente, 2014 to 2015. McRobot and MotoP. Title: "Design and Prototyping of McRobot Version 3.1: Multi-modality Compatible Robot for Image Guided Minimally Invasive Intervention and Therapy".
+Earlier versions of McRobot were pulled by long cables. With Xiaolong we changed to air. He designed and printed MotoP, a small motor that takes one step for every pulse of air, and built McRobot 3.1 around it. We put it in an MRI scanner in Hengelo and it did not show up in the images, which is exactly what you want. This is where my work on air motors started.
+https://foadsf.github.io/collaborations/xiaolong-zhi/
+
+### Rob Kers
+BSc student, University of Twente, 2015. Head-controlled endoscope. Title: "Head mounted control system for robotic assisted thoracoscopic surgery".
+In keyhole surgery an assistant usually holds the camera. Rob made a system where the surgeon wears a headset and steers the camera by looking around, with a foot switch to turn it on and off. We worked on it with heart surgeon Massimo Mariani, and Rob and I went to see one of the operations it was meant for.
+https://foadsf.github.io/collaborations/rob-kers/
+
+### Vincent Groenhuis
+MSc student, Embedded Systems, University of Twente, 2014. MRI-guided breast biopsy. Title: "Improving accuracy and efficiency in MRI-navigated breast biopsy".
+Vincent built a six-legged robot from plastic parts and air-driven steppers that lines up a biopsy needle inside an MRI scanner. I was one of his supervisors, though the work and the ideas were very much his own. He stayed for a PhD, and we kept working next to each other on MURAB and on student projects.
+https://foadsf.github.io/collaborations/vincent-groenhuis/
+
+### Djarek van den Hoogen
+MSc student, TU Eindhoven, 2012 to 2013. McRobot. Title: "Conceptual Mechanism Design and Kinematic Analysis of an MRI Compatible Surgery Robot".
+There is very little room between a patient and the wall of an MRI scanner. Djarek designed a McRobot that fits there: three flexible legs that follow the body, and three ropes that tilt the needle. Because it sits on the patient, it moves along when they breathe.
+https://foadsf.github.io/collaborations/djarek-van-den-hoogen/
+
+### Jeroen Graafmans
+MSc student, TU Eindhoven, 2012 to 2013. McRobot. Title: "Conceptual design and modeling of end-effector for McRobot MRI compatible robot for minimally invasive interventions and therapy: tool feeding mechanism and force-feedback".
+While Djarek worked on the robot itself, Jeroen designed the part that holds the needle. It pushes the needle in, can keep turning it, and measures the forces on it. The force sensor is one piece that bends slightly. The movement is read with light, so nothing electrical has to go into the scanner.
+https://foadsf.github.io/collaborations/jeroen-graafmans/
+
+### Siamak Hajizadeh Farkoush
+Fellow researcher, Amirkabir University, Tehran, 2007 to 2009. The first McRobot. Title: "Mechanism design of a patient-mounted MRI compatible robot (McRobot)".
+Siamak and I designed and built the first McRobot in Mostafa Rostami's lab. It was made of plastic, sat on the patient, and was moved by cables so that the motors could stay away from the magnet. We presented it at the ISB congress in Cape Town in 2009 and have a patent on it together.
+https://foadsf.github.io/collaborations/siamak-hajizadeh-farkoush/
+
+### Amirhossein Salimi
+Fellow researcher, Amirkabir University, Tehran, 2007 to 2009. The first McRobot. Title: "Mechanism design of a patient-mounted MRI compatible robot (McRobot)".
+A needle robot should tilt the needle without moving the point where it enters the skin. Amirhossein and I worked out the ring and slide that do that in the first McRobot. He is a co-author of the 2009 paper and a co-inventor on the patent.
+https://foadsf.github.io/collaborations/amirhossein-salimi/
+
+### Hashem Yousefi
+Fellow researcher, Amirkabir University, Tehran, 2008 to 2010. Needles and soft tissue. Title: "Dynamic modelling of McRobot and needle insertion into soft tissue".
+To steer a needle well you need to know how tissue pushes back. Hashem and I measured that force on real tissue and wrote several papers about it, and about how McRobot moves.
+https://foadsf.github.io/collaborations/hashem-yousefi/
+
+### Mohammad Hossein Salimi
+Fellow researcher, Amirkabir University, Tehran, 2009 to 2011. Injection robot. Title: "Radio Drug Injection Robot".
+Staff who inject radioactive drugs get a small dose every time. Mohammad Hossein's idea was a robot that does the injection from behind a shield. I was one of the co-inventors on the patent, which was registered in Iran in 2011.
+https://foadsf.github.io/collaborations/mohammad-hossein-salimi/
+
+### Hosseinali Ramezanpour Chari
+Fellow researcher, Amirkabir University, Tehran, 2009 to 2011. Needles and soft tissue. Title: "Applications of needle insertion with rotating capability in manipulator".
+If you rotate a needle while pushing it in, it goes in more easily and bends the tissue less. Hosseinali and I looked at how a robot could make use of that, and wrote about it with Hashem Yousefi in 2010. We are also co-inventors on the injection robot.
+https://foadsf.github.io/collaborations/hosseinali-ramezanpour-chari/
+
+### Yasaman Ganji
+Fellow researcher, Amirkabir University, Tehran, 2009 to 2010. Needles and soft tissue. Title: "Primary design of MRI compatible needle for the purpose of soft tissue insertion".
+A normal steel needle leaves a dark smear in an MRI image, right where you want to look. Yasaman, Hashem Yousefi and I looked at other materials and tip shapes, and at how thin a needle can be before it bends.
+https://foadsf.github.io/collaborations/yasaman-ganji/
+
+### Maida Ranjbar
+MSc student, Amirkabir University, Tehran, 2009 to 2011. Markers for MRI. Title: "Material selection and marker detection in MR images of an MRI-compatible robot".
+A good MRI robot is invisible in the image, which means you can't see where it is either. Maida tested materials for small markers that do show up, and wrote software that finds them in the scan. She presented the work at the ISB congress in Brussels in 2011.
+https://foadsf.github.io/collaborations/maida-ranjbar/

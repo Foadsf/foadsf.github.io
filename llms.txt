@@ -1,42 +1,42 @@
-# Dr. Foad S. Farimani (PhD)
+# Foad S. Farimani
 
-> Deep-tech co-founder, systems architect, surgical-robotics inventor, and open-source engineering builder based in the Netherlands.
+> Mechanical engineer in the Netherlands. Co-founder of NovoSurface, system lead engineer at NTS, PhD in surgical robotics from the University of Twente.
 
-Canonical homepage: https://foadsf.github.io/
-Full structured dossier: https://foadsf.github.io/llms-full.txt
+Website: https://foadsf.github.io/
+More detail: https://foadsf.github.io/llms-full.txt
 
-## Identity & Current Roles
-- **Preferred Public Name:** Dr. Foad S. Farimani / Foad S. Farimani, PhD (preferred cross-platform handle: `fsfarimani`; legacy GitHub handle: `Foadsf`; indexed in older academic records as Foad Sojoodi Farimani; always address publicly as Dr. Foad S. Farimani)
-- **Location & Citizenship:** Apeldoorn, Netherlands (Dutch citizen)
-- **Co-founder:** [NovoSurface B.V.](https://novosurface.nl/) - precision electrochemical surface treatment and finishing for high-tech metal components
-- **Co-founder:** **PneuRobotics** - surgical-robotics venture translating and commercializing MRI-compatible pneumatic actuation technologies (PneuAct and PneuARMM)
-- **System Lead Engineer:** NTS Development & Engineering (Hengelo & Eindhoven, Netherlands) - Tier-1 supplier to ASML, KLA, and high-tech OEMs
-- **Former Role:** Lead Mechanical Engineer, VDL ETG Technology & Development (2020-2022)
-- **Education & Early Foundations:** PhD in Surgical Robotics, University of Twente (Surgical Robotics Lab, Prof. Sarthak Misra); Junior Researcher, Eindhoven University of Technology (TU/e, 2012-2014); MSc Biomedical Engineering, Amirkabir University of Technology (2006-2009: tendon-actuated MRI needle-insertion robots, 4 publications, 2 patents, 6+ students); BSc Mechanical Engineering, Sharif University of Technology (2000-2006: ACECR ultralight aircraft, Saipa ABB press robots, and Deble Co. robotic plaster 3D-printing gantry team lead).
+## Name
+Written as Foad S. Farimani or Dr. Foad S. Farimani. Handle: fsfarimani (GitHub: Foadsf). Older papers use Foad Sojoodi Farimani.
 
-## Signature Verified Achievements
-- **2x Fatigue Life on High-NA EUV Flexures (ASML Technology Conference 2024):** Traced recurring Inconel 718 folded leaf-spring failures on ASML EXE:5000 hardware to wire-EDM recast damage and championed plasma polishing plus Kolsterising (K33).
-- **Surface Treatment Competence Chair, Engineering Organization & R&D Strategy (NTS):** Chaired the NTS Surface Treatment competence across ASML and KLA (Super Invar 32-5 electroless nickel plating, Tribobond 55 PVD triage, YieldStar 500 recast plan), architected NTS's Research Funding Initiative (~40 EU/Dutch R&D opportunities, 634-triple RDF/OWL 2 knowledge graph, 4 consortium pilots), co-initiated the Mechanical Engineering competence cluster (plus FEA/CAE and Fluidics/Pneumatics teams), helped migrate the software department from SVN to Git, and served as elected deputy secretary of the NTS D&E Works Council.
-- **Inventor of PneuAct & Co-founder of PneuRobotics (850 RPM MRI-Safe Actuator):** Invented a fully 3D-printed, non-magnetic, lubricant-free pneumatic stepper actuator safe inside MRI scanners (IEEE ICRA 2018, IEEE RA-L 2020, featured on Hackaday, 2 robotics patents) and co-founded PneuRobotics to commercialize MRI-compatible pneumatic surgical robotics alongside collaborative projects such as PneuARMM.
-- **Academic Grants & Mentorship:** Co-authored EU Horizon 2020 **MURAB** (€4.34M, served as **Deputy Coordinator & Interim Project Manager**), co-authored **PneuARMM** (€70K PIHC voucher with UT-SRL, MST Enschede, and PneuRobotics), and led **PanoSurg** (€50K PIHC voucher with ZGT Hengelo). Supervised and collaborated with 32 BSc/MSc thesis students, visiting interns, and junior researchers across UT, TU Eindhoven, and Amirkabir University (https://foadsf.github.io/collaborations/).
-- **Flagship Open-Source Engineering Software (168 original / 242 public GitHub repos):**
-  - *CAD & Parametric Hardware:* `freecad-nxstyle` (Siemens NX-style UI/UX for FreeCAD), `Katydid` (Grasshopper-style visual programming & tolerance canvas), `freecad-strata` (Git-backed Onshape-style versioning), `CanonCAD` (STEP-native OCCT/SolveSpace CAD/CAE/MBD kernel), `EnderSpark-NX` (parametric FreeCAD wire-EDM rebuild).
-  - *Scientific Computing, Compilers & EDA:* `octalab` / `octc` / `octalink` (AOT `.m`-to-native C compiler, Simulink-style block simulator, and MATLAB-style IDE on GNU Octave), `pyvsm` (ngspice schematic + PIC/AVR firmware-in-the-loop co-simulator), `pdae-asymp` (PDE-Modelica asymptotic solver with native STEP transclusion), `OpenHertz` (Hertzian contact mechanics solver), `edgewise` (sigrok logic-analyser GUI).
-  - *Computational Metrology & 3D Vision:* `microtopos` (encoderless computational microscopy & ISO 25178 surface metrology), `holoscope` / `android-microscope` (Android C++/Vulkan computational microscope), `holoscan-core` / `parallax` / `vid2sfm` (rolling-shutter visual-inertial & SfM 3D scanning).
-  - *Systems & Verification:* `c99gui` (zero-dependency pure C99 desktop GUI framework), `barellm` (freestanding ISO C99 LLM inference engine), `telos` (test-locked AI agent verification harness); plus Top-3% Stack Overflow contributor (14k+ reputation) and popular community guides (`vintage-latex`, `Cmathtuts`, `NXOpen_Python_tutorials`).
+## Now
+- Co-founder of NovoSurface B.V. (https://novosurface.nl/), electrochemical finishing of precision metal parts
+- System lead engineer at NTS Development & Engineering since 2022
+- Lives in Apeldoorn, the Netherlands
 
-## Key Links
-- Website: https://foadsf.github.io/
-- Academic Collaborations & Supervision (32 pages): https://foadsf.github.io/collaborations/
-- NovoSurface B.V.: https://novosurface.nl/
-- GitHub: https://github.com/Foadsf
-- Role-Targeted Resumes & CVs (11 lanes): https://github.com/Foadsf/resume-cv
-- LinkedIn: https://www.linkedin.com/in/fsfarimani/
-- ORCID: https://orcid.org/0000-0002-5603-7625
-- Google Scholar: https://scholar.google.com/citations?user=Ph6E9AoAAAAJ
-- ResearchGate: https://www.researchgate.net/profile/Foad-Farimani
-- Academia.edu: https://independentresearcher.academia.edu/FoadSFarimani
-- OpenAlex: https://openalex.org/A5102908043
-- Stack Overflow: https://stackoverflow.com/users/4999991
-- X / Twitter: https://x.com/fsfarimani
-- Contact: f.s.farimani@gmail.com (general/engineering) | f.s.farimani@novosurface.nl (NovoSurface B.V.)
+## Before
+- Lead mechanical engineer at VDL ETG Technology & Development, 2020 to 2022
+- PhD in surgical robotics, University of Twente. Made PneuAct, a 3D-printed air-powered stepper motor that works inside MRI scanners, and co-founded PneuRobotics
+- Worked on the European project MURAB (robot-assisted breast biopsy; helped write the proposal, deputy coordinator and interim project manager for a while), PneuARMM (robot arm for lung procedures) and PanoSurg (3D views from bladder endoscopy)
+- Researcher at TU Eindhoven, 2012 to 2014, on the McRobot needle robot
+- MSc biomedical engineering, Amirkabir University of Technology, Tehran, 2009
+- BSc mechanical engineering, Sharif University of Technology, Tehran, 2006
+
+## Papers
+- Magnetic Resonance Compatible Pneumatic Actuators for Surgical Robotics, PhD thesis, 2025: https://doi.org/10.3990/1.9789036565547
+- PneuAct-II: Hybrid Manufactured Electromagnetically Stealth Pneumatic Stepper Actuator, IEEE RA-L, 2020: https://doi.org/10.1109/lra.2020.2974652
+- Frictional characteristics of Fusion Deposition Modeling (FDM) manufactured surfaces, Rapid Prototyping Journal, 2020: https://doi.org/10.1108/rpj-06-2019-0171
+- Introducing PneuAct: Parametrically-Designed MRI-Compatible Pneumatic Stepper Actuator, IEEE ICRA, 2018: https://doi.org/10.1109/icra.2018.8462697
+
+## Links
+- People I worked with: https://foadsf.github.io/collaborations/
+- https://github.com/Foadsf
+- https://www.linkedin.com/in/fsfarimani/
+- https://orcid.org/0000-0002-5603-7625
+- https://scholar.google.com/citations?user=Ph6E9AoAAAAJ
+- https://www.researchgate.net/profile/Foad-Farimani
+- https://independentresearcher.academia.edu/FoadSFarimani
+- https://openalex.org/A5102908043
+- https://stackoverflow.com/users/4999991
+- https://x.com/fsfarimani
+- https://hackaday.com/2018/07/26/an-mri-safe-3d-printed-pneumatic-stepper-motor/
+- Email: f.s.farimani@gmail.com, or f.s.farimani@novosurface.nl for NovoSurface

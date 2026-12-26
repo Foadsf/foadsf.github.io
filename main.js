@@ -33,14 +33,21 @@
     });
   }
 
-  // 3. Role-targeted CV dropdown sync
-  const cvSelect = document.getElementById("cvSelect");
-  const cvGoBtn = document.getElementById("cvGoBtn");
-  if (cvSelect && cvGoBtn) {
-    cvSelect.addEventListener("change", function () {
-      cvGoBtn.setAttribute("href", cvSelect.value);
+  // 3. Filter on the collaborations page
+  const filters = Array.from(document.querySelectorAll(".filter-btn"));
+  const cards = Array.from(document.querySelectorAll(".collab-card"));
+  filters.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const place = btn.getAttribute("data-filter");
+      filters.forEach(function (b) {
+        b.classList.toggle("is-active", b === btn);
+        b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+      });
+      cards.forEach(function (card) {
+        card.hidden = place !== "all" && card.getAttribute("data-place") !== place;
+      });
     });
-  }
+  });
 
   // 4. One-click email copy buttons
   document.querySelectorAll(".copy-btn").forEach(function (btn) {

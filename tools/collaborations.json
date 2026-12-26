@@ -1,0 +1,361 @@
+[
+  {
+    "slug": "rihards-belinskis", "name": "Rihards Belinskis", "role": "MSc student, Systems and Control", "years": "2019 to 2020", "place": "srl", "topic": "Electronics for PneuARMM",
+    "title": "Designing electropneumatic control unit (EPCU) and motor identification setup of the PneuARMM robot",
+    "card": "Built the electronics that drive the PneuARMM robot, one board per air motor.",
+    "body": ["PneuARMM needed several air motors to move together. Rihards designed the electronics for that: one main controller, a separate board for each motor, and the firmware that keeps them in step.", "He also made an optical encoder that can go into an MRI scanner, so the robot knows where it is. Everything was designed with open-source tools, mostly KiCad."],
+    "figures": [
+      {"file": "rihards-belinskis-1.jpg", "caption": "The finished control box.", "alt": "Clear acrylic box with circuit boards, coloured wires and air hoses"},
+      {"file": "rihards-belinskis-2.jpg", "caption": "Two motor boards, designed in KiCad.", "alt": "Two green circuit boards side by side"},
+      {"file": "rihards-belinskis-3.jpg", "caption": "The MRI-safe optical encoder, exploded view.", "alt": "Exploded CAD view of an optical encoder"}
+    ],
+    "links": [{"label": "Thesis", "url": "https://essay.utwente.nl/80843/"}], "source": "MSc thesis BW-723, 2020"
+  },
+  {
+    "slug": "morteza-mojarradi", "name": "Morteza Mojarradi", "role": "Junior engineer", "years": "2019 to 2020", "place": "srl", "topic": "PneuARMM",
+    "title": null,
+    "card": "Designed and built the mechanics of PneuARMM, our MRI-guided robot arm for lung procedures.",
+    "body": ["We hired Morteza for PneuARMM, a robot arm that positions a needle for lung procedures inside an MRI scanner. He designed and built the mechanics: the parallelogram arm, the joints and the mounting.", "He is also a co-author of our PneuAct-II paper."],
+    "figures": [
+      {"file": "morteza-mojarradi-1.jpg", "caption": "The first PneuARMM prototype on the bench.", "alt": "Acrylic robot arm prototype with air hoses on a desk"},
+      {"file": "morteza-mojarradi-2.jpg", "caption": "The mechanical design, with the needle guide on the left.", "alt": "CAD view of the PneuARMM arm with labelled parts"}
+    ],
+    "links": [{"label": "PneuAct-II paper", "url": "https://doi.org/10.1109/lra.2020.2974652"}], "source": "PneuARMM project files and dissertation appendix"
+  },
+  {
+    "slug": "tim-slangen", "name": "Tim Slangen", "role": "BSc student, Mechanical Engineering", "years": "2019", "place": "srl", "topic": "PneuAct II",
+    "title": "Mechanical performance validation of a hybrid manufactured pneumatic stepper motor: PneuAct II",
+    "card": "Milled 3D-printed cylinders to size and measured what that does for the motor.",
+    "body": ["3D-printed cylinders are never quite round or smooth, so an air motor made from them leaks or sticks. Tim printed the parts first and then milled the sliding surfaces.", "He tested several clearances between piston and cylinder and measured the torque of each version, which told us how tight the fit should be."],
+    "figures": [
+      {"file": "tim-slangen-1.jpg", "caption": "PneuAct II, printed first and then milled.", "alt": "White 3D-printed air motor with a worm gear"},
+      {"file": "tim-slangen-2.jpg", "caption": "The desktop milling machine Tim used.", "alt": "Orange and grey desktop CNC mill"},
+      {"file": "tim-slangen-3.jpg", "caption": "The rig for measuring torque with weights.", "alt": "Small motor on a clear plate with a pulley"}
+    ],
+    "links": [], "source": "BSc thesis, 2019"
+  },
+  {
+    "slug": "roeland-heeres", "name": "Roeland Heeres", "role": "BSc student, Mechanical Engineering", "years": "2019 to 2020", "place": "srl", "topic": "Friction in printed parts",
+    "title": null,
+    "card": "Looked at how printed layers affect friction in sliding joints.",
+    "body": ["Air motors like PneuAct depend on printed parts sliding over each other. Roeland worked on round sliding joints and on how the print direction and the layer lines change the way they move.", "It followed on from my own friction study of printed surfaces."],
+    "figures": [
+      {"file": "roeland-heeres-1.jpg", "caption": "A printed surface under the microscope, from the friction study behind this project.", "alt": "Ridged surface shown half as a colour height map and half in grey"},
+      {"file": "roeland-heeres-2.jpg", "caption": "Cylinders printed in different materials.", "alt": "Six small printed cylinder blocks in white, black, green and clear plastic"}
+    ],
+    "links": [{"label": "Friction paper", "url": "https://doi.org/10.1108/rpj-06-2019-0171"}], "source": "Rapid Prototyping Journal 2020 and dissertation"
+  },
+  {
+    "slug": "damian-gonzalez-gonzalez", "name": "Damian Gonzalez Gonzalez", "role": "Visiting BSc student, Tecnológico de Monterrey", "years": "2019", "place": "srl", "topic": "PneuAct control",
+    "title": null,
+    "card": "Worked on the timing of the valves that make PneuAct step.",
+    "body": ["PneuAct turns when valves open and close in the right order. Damian worked on that timing. He simulated the circuit first, then built it on a breadboard and tried it on a real motor."],
+    "figures": [
+      {"file": "damian-gonzalez-gonzalez-1.jpg", "caption": "The valve driver on a breadboard.", "alt": "Arduino board, breadboard and red LEDs"},
+      {"file": "damian-gonzalez-gonzalez-2.jpg", "caption": "The PneuAct motor used in the tests.", "alt": "Close-up of a white 3D-printed air motor"}
+    ],
+    "links": [], "source": "Internship presentation, 2019"
+  },
+  {
+    "slug": "ana-sofia-rafael", "name": "Ana Sofia Rafael", "role": "Visiting MSc student, University of Porto", "years": "2018", "place": "srl", "topic": "PneuAct control",
+    "title": "Electro-pneumatic control system for a two degrees of freedom demonstrative mechanism actuated with PneuAct",
+    "card": "Made two PneuAct motors work together in one small mechanism.",
+    "body": ["Ana Sofia built the control system for a small mechanism with two PneuAct motors: the electronics, the encoder reading and the code that sets speed and position.", "She also set up a bench to measure the forces the motor produces."],
+    "figures": [
+      {"file": "ana-sofia-rafael-1.jpg", "caption": "The bench for measuring motor forces.", "alt": "Motor in a clear test frame connected to a servo drive"},
+      {"file": "ana-sofia-rafael-2.jpg", "caption": "Wiring of the controller.", "alt": "Wiring diagram with breadboards, an Arduino and a display"}
+    ],
+    "links": [], "source": "Project report, July 2018"
+  },
+  {
+    "slug": "atakan-zeybek", "name": "Atakan Zeybek", "role": "Visiting BSc student, Istanbul Technical University", "years": "2018", "place": "srl", "topic": "Test cage and acetone chamber",
+    "title": "Development of a thermal cage for high frequency coil driver heat experiments",
+    "card": "Designed a closed test cage for heat experiments and a chamber for smoothing printed parts.",
+    "body": ["Atakan designed and built a closed cage for heat experiments on coil drivers.", "He was also part of the student team that Mert Kaya and I put together to smooth 3D-printed parts with acetone vapour, and he made the design of the chamber."],
+    "figures": [
+      {"file": "atakan-zeybek-1.jpg", "caption": "Design of the thermal cage.", "alt": "CAD view of a glass cage with an aluminium frame"},
+      {"file": "atakan-zeybek-2.jpg", "caption": "The cage in the lab.", "alt": "Glass cage with aluminium frame and a copper coil inside"},
+      {"file": "atakan-zeybek-3.jpg", "caption": "His design for the acetone chamber.", "alt": "Grey box-shaped chamber with an open lid"}
+    ],
+    "with": "Mert Kaya", "links": [], "source": "Internship report, 2018, and dissertation Fig. D.6"
+  },
+  {
+    "slug": "ayhan-alp-aydeniz", "name": "Ayhan Alp Aydeniz", "role": "Visiting BSc student, Özyeğin University", "years": "2018", "place": "srl", "topic": "Acetone smoothing",
+    "title": "Development of High Frequency Coil Driver",
+    "card": "Measured how much smoother printed parts get in acetone vapour.",
+    "body": ["Ayhan Alp treated printed parts with acetone vapour and compared the surfaces before and after. The goal was smoother channels for steering micro-robots.", "He also worked on the electronics of a coil driver. Mert Kaya supervised his internship."],
+    "figures": [
+      {"file": "ayhan-alp-aydeniz-1.jpg", "caption": "Printed surface before (top) and after (bottom) acetone vapour. The height scales differ.", "alt": "Two colour height maps, ridged above and smooth below"},
+      {"file": "ayhan-alp-aydeniz-2.jpg", "caption": "The same comparison under an electron microscope.", "alt": "Rough printed surface above, smooth surface below"},
+      {"file": "ayhan-alp-aydeniz-3.jpg", "caption": "Power filter of the coil driver.", "alt": "Large black capacitors on a copper board"}
+    ],
+    "with": "Mert Kaya", "links": [], "source": "Internship report, 2018"
+  },
+  {
+    "slug": "uthvag-sakthivel", "name": "Uthvag Sakthivel", "role": "Visiting BSc student, SRM University", "years": "2018", "place": "srl", "topic": "Acetone smoothing",
+    "title": null,
+    "card": "Part of the team that built a chamber for smoothing 3D-printed parts.",
+    "body": ["Uthvag was part of the student team that Mert Kaya and I put together to smooth 3D-printed parts with acetone vapour.", "Together they designed and built the chamber, chose the sensors and electronics, and wrote the software to control it."],
+    "figures": [
+      {"file": "uthvag-sakthivel-1.jpg", "caption": "Printed cubes during a run in the team's test chamber.", "alt": "Rows of small black cubes on foil with a fan beside them"}
+    ],
+    "with": "Mert Kaya", "links": [], "source": "Dissertation Fig. D.7"
+  },
+  {
+    "slug": "abhishek-patel", "name": "Abhishek Patel", "role": "Visiting BSc student, SRM University", "years": "2018", "place": "srl", "topic": "Acetone smoothing",
+    "title": null,
+    "card": "Part of the team that built a chamber for smoothing 3D-printed parts.",
+    "body": ["Abhishek joined the same acetone smoothing team in the summer of 2018.", "Getting an even result depends on how the vapour moves around the parts, so the team tried different fan layouts inside the chamber."],
+    "figures": [
+      {"file": "abhishek-patel-1.jpg", "caption": "The team's two-fan layout, seen from above.", "alt": "Two small fans facing each other in a foil-lined box"}
+    ],
+    "with": "Mert Kaya", "links": [], "source": "Team photo in the 2018 internship reports"
+  },
+  {
+    "slug": "ruud-spoor", "name": "Ruud Spoor", "role": "MSc student", "years": "2016", "place": "ram", "topic": "MURAB",
+    "title": "Design of an Ultrasound Guided Breast Biopsy End-effector",
+    "card": "Designed and built the biopsy tool at the end of the MURAB robot arm.",
+    "body": ["MURAB was a European project on robot-assisted breast biopsy. Ruud took my first sketches and turned them into a working tool for the robot arm. It holds an ultrasound probe, a needle guide and a camera.", "He modelled it in FreeCAD, built it, and tested it on a phantom."],
+    "figures": [
+      {"file": "ruud-spoor-1.jpg", "caption": "The tool on the robot arm, scanning a phantom.", "alt": "White robot arm with a biopsy tool touching a yellow phantom"},
+      {"file": "ruud-spoor-2.jpg", "caption": "The ultrasound probe in the middle, the needle guide on the left.", "alt": "Close-up of the biopsy tool on the phantom"},
+      {"file": "ruud-spoor-3.jpg", "caption": "The FreeCAD model.", "alt": "CAD model of the biopsy tool above a dome"}
+    ],
+    "links": [], "source": "MSc thesis 047RAM2016"
+  },
+  {
+    "slug": "tomas-johannink", "name": "Tomas Johannink", "role": "MSc student, Health Sciences", "years": "2016", "place": "ram", "topic": "Decisions in medical technology",
+    "title": "Design of a Decision Making Model to Aid in the Development of Medical Technology",
+    "card": "Made a step-by-step model for deciding whether a medical device is worth developing.",
+    "body": ["Many medical devices fail for reasons that have little to do with engineering. Tomas made a model that takes a research team through the questions they should ask early: who needs it, who pays for it, and is it worth the cost?", "I was his daily supervisor, together with a committee from Health Sciences."],
+    "figures": [
+      {"file": "tomas-johannink-1.svg", "caption": "The main stages of the model, simplified.", "alt": "Flow chart from design idea through funding and cost effectiveness to a decision"}
+    ],
+    "with": "Marjan Hummel, Erik Koffijberg and Koen Degeling", "links": [], "source": "Redrawn from sections 4.2.1 to 4.2.12 of the MSc thesis"
+  },
+  {
+    "slug": "charalambos-rossides", "name": "Charalambos Rossides", "role": "MSc student", "years": "2015 to 2016", "place": "ram", "topic": "MotoP 2",
+    "title": "Design and implementation of a modular, customizable and multi-modality compatible actuator with position feedback",
+    "card": "Built a 3D-printed air motor that can be resized by changing a few numbers.",
+    "body": ["Charalambos made the second version of MotoP, our air-powered motor for MRI and CT scanners. The whole motor is described in FreeCAD and Python, so you can change its size and print a new one.", "He also designed printed valves and an optical encoder to go with it."],
+    "figures": [
+      {"file": "charalambos-rossides-1.jpg", "caption": "MotoP 2 on the test bench, with its valves and controller.", "alt": "Clear printed motor connected to valves and an Arduino"},
+      {"file": "charalambos-rossides-2.jpg", "caption": "The optical encoder, exploded view.", "alt": "Exploded CAD view of an encoder with a slotted disk"},
+      {"file": "charalambos-rossides-3.jpg", "caption": "The motor in a CT scan.", "alt": "CT scan rendering of a cylindrical motor on black"}
+    ],
+    "with": "Dannis Brouwer", "links": [], "source": "MSc thesis 032RAM2016 and dissertation Fig. C.3"
+  },
+  {
+    "slug": "robert-van-der-wal", "name": "Robert van der Wal", "role": "BSc student", "years": "2016", "place": "ram", "topic": "McRobot",
+    "title": "The design and evaluation of a human in the loop control system for the McRobot 3.1",
+    "card": "Connected a haptic joystick to McRobot so a person can steer the needle.",
+    "body": ["Robert connected a haptic joystick to McRobot, so that someone can steer the needle by hand from outside the scanner. He compared a few ways of doing it, filtered out hand tremor, and tested the final version on the real robot."],
+    "figures": [
+      {"file": "robert-van-der-wal-1.jpg", "caption": "Steering McRobot with the joystick.", "alt": "Hand on a haptic joystick next to a small white robot"},
+      {"file": "robert-van-der-wal-2.jpg", "caption": "McRobot on a torso model, with the joystick beside it.", "alt": "Small robot strapped to a white torso model"}
+    ],
+    "with": "Jan Broenink, Jan Buitenweg and Vincent Groenhuis", "links": [], "source": "BSc thesis 027RAM2016"
+  },
+  {
+    "slug": "mohamed-issa", "name": "Mohamed Issa", "role": "BSc student", "years": "2016", "place": "ram", "topic": "MURAB",
+    "title": "Development of environmental awareness for the Kuka robot arm",
+    "card": "Used a Kinect camera to make a robot arm move out of people's way.",
+    "body": ["A robot that works next to a patient has to notice people. Mohamed used a Kinect depth camera to see what was around the robot arm, and wrote software that makes the arm avoid whatever comes too close."],
+    "figures": [
+      {"file": "mohamed-issa-1.jpg", "caption": "The camera watching the robot arm.", "alt": "Depth camera on a tripod facing a white robot arm"},
+      {"file": "mohamed-issa-2.jpg", "caption": "The software's model of the arm, drawn over the camera image.", "alt": "Camera image with white lines and red dots along the robot arm"},
+      {"file": "mohamed-issa-3.jpg", "caption": "The arm used in the project.", "alt": "White KUKA robot arm"}
+    ],
+    "with": "Françoise Siepel, Ferdi van der Heijden and Gerrit Folkertsma", "links": [], "source": "BSc thesis 031RAM2016"
+  },
+  {
+    "slug": "jur-eekelder", "name": "Jur Eekelder", "role": "BSc student", "years": "2016", "place": "ram", "topic": "MURAB",
+    "title": "Feasibility Study on an Acoustically transparent pressure sensor for mechanical imaging for the MURAB project",
+    "card": "Studied whether you can feel a tumour with a pressure sensor on an ultrasound probe.",
+    "body": ["Tumours are often stiffer than the tissue around them. Jur studied whether a thin pressure sensor on an ultrasound probe could pick that up without blocking the ultrasound.", "He simulated how a hard lump changes the pressure at the skin, using open-source tools."],
+    "figures": [
+      {"file": "jur-eekelder-1.jpg", "caption": "Simulated stress in soft tissue without a lump (top) and with one (bottom).", "alt": "Two red and blue stress maps of tissue being pressed"}
+    ],
+    "with": "Remco Wiegerink and Gijs Krijnen", "links": [], "source": "BSc thesis 020RAM2016 and dissertation Fig. C.11"
+  },
+  {
+    "slug": "anne-schrader", "name": "Anne Schrader", "role": "BSc student, Biomedical Technology", "years": "2016", "place": "ram", "topic": "Ultrasound inside MRI",
+    "title": "The feasibility of an MRI compatible ultrasound transducer",
+    "card": "Tested whether an ultrasound probe can work inside an MRI scanner.",
+    "body": ["MRI gives detailed images and ultrasound gives fast ones, so it would be useful to have both at once. Anne built small prototypes and put them in an MRI scanner to see how much they disturb the picture.", "Her conclusion was that it should be possible, as long as the shielding is good enough."],
+    "figures": [
+      {"file": "anne-schrader-1.jpg", "caption": "Two of the prototypes: copper only, and with the piezo element.", "alt": "Two small copper plates with thin wires"},
+      {"file": "anne-schrader-2.jpg", "caption": "MRI scans of the phantom: empty (A), with the piezo element (B), the copper (C) and the full prototype (D).", "alt": "Four grey MRI images labelled A to D"},
+      {"file": "anne-schrader-3.jpg", "caption": "A prototype inside the test phantom.", "alt": "Yellow gel block with a small copper plate inside"}
+    ],
+    "with": "Jan Buitenweg and Jan Broenink", "links": [], "source": "BSc thesis 021RAM2016"
+  },
+  {
+    "slug": "dinah-kleiboer", "name": "Dinah Kleiboer", "role": "BSc student, Advanced Technology", "years": "2016", "place": "ram", "topic": "McRobot",
+    "title": "Design & Prototype of McRobot 3.2",
+    "card": "Redesigned McRobot to be stiffer and simpler to strap onto a patient.",
+    "body": ["McRobot is a small robot that sits on the patient and points a needle during an MRI scan. Dinah gave it a new mechanism that is stiffer and always turns around the point where the needle enters the skin.", "She designed it, printed it and got it moving."],
+    "figures": [
+      {"file": "dinah-kleiboer-1.jpg", "caption": "The McRobot 3.2 prototype.", "alt": "White 3D-printed robot with a needle and a ring base"},
+      {"file": "dinah-kleiboer-2.jpg", "caption": "The final design, with a larger range of motion.", "alt": "CAD view of the robot with two motors and a needle holder"},
+      {"file": "dinah-kleiboer-3.jpg", "caption": "The first working setup, with valves and controller.", "alt": "Printed robot in sunlight beside valves and a breadboard"}
+    ],
+    "with": "Dannis Brouwer", "links": [], "source": "BSc thesis 010RAM2016 and dissertation Fig. C.4"
+  },
+  {
+    "slug": "soheila-rouhidehkordi", "name": "Soheila Rouhidehkordi", "role": "Junior researcher", "years": "2016 to 2017", "place": "ram", "topic": "PanoSurg",
+    "title": null,
+    "card": "Turned ordinary bladder endoscopy video into a 3D model.",
+    "body": ["During bladder surgery the surgeon sees only a small part of the bladder at a time. PanoSurg, a project with urologist Erik Cornel at ZGT, was about giving them the whole picture.", "Soheila did the computer vision: following the camera through the video and building a 3D surface from it."],
+    "figures": [
+      {"file": "soheila-rouhidehkordi-1.jpg", "caption": "3D surface built from endoscopy video, with one of the video frames.", "alt": "Grey 3D surface linked to a small endoscope image"}
+    ],
+    "with": "Erik Cornel (ZGT)", "links": [], "source": "Dissertation Fig. C.6"
+  },
+  {
+    "slug": "gerjanne-dekker", "name": "Gerjanne Dekker", "role": "BSc student", "years": "2015", "place": "ram", "topic": "AeroWorks",
+    "title": "Modular lightweight robotic manipulator design",
+    "card": "Designed a light robot arm that hangs under a drone.",
+    "body": ["AeroWorks was a European project on drones that can do small repairs on chimneys, wind turbines and other places that are hard to reach.", "Gerjanne designed a light arm for such a drone, built a first prototype, and used what she learned for a second design."],
+    "figures": [
+      {"file": "gerjanne-dekker-1.jpg", "caption": "The second design.", "alt": "CAD view of a six-sided robot arm with blue links"},
+      {"file": "gerjanne-dekker-2.jpg", "caption": "How the arm hangs under the drone.", "alt": "Drawing of a drone with a six-sided arm below it"},
+      {"file": "gerjanne-dekker-3.jpg", "caption": "A motor built into one of the joints.", "alt": "Small motor inside a white printed joint"}
+    ],
+    "links": [], "source": "BSc report, 2015"
+  },
+  {
+    "slug": "xiaolong-zhi", "name": "Xiaolong Zhi", "role": "MSc student", "years": "2014 to 2015", "place": "ram", "topic": "McRobot and MotoP",
+    "title": "Design and Prototyping of McRobot Version 3.1: Multi-modality Compatible Robot for Image Guided Minimally Invasive Intervention and Therapy",
+    "card": "Built the first McRobot with air motors instead of cables.",
+    "body": ["Earlier versions of McRobot were pulled by long cables. With Xiaolong we changed to air. He designed and printed MotoP, a small motor that takes one step for every pulse of air, and built McRobot 3.1 around it.", "We put it in an MRI scanner in Hengelo and it did not show up in the images, which is exactly what you want. This is where my work on air motors started."],
+    "figures": [
+      {"file": "xiaolong-zhi-1.jpg", "caption": "McRobot 3.1.", "alt": "White and black three-legged robot with orange diaphragms on black cloth"},
+      {"file": "xiaolong-zhi-2.jpg", "caption": "MotoP, the printed air motor.", "alt": "Close-up of a translucent printed motor"},
+      {"file": "xiaolong-zhi-3.jpg", "caption": "The MRI test. You can see the hands holding the robot, but not the robot.", "alt": "Colour MRI rendering of a torso with labels pointing to two hands"}
+    ],
+    "with": "Dannis Brouwer and Jan Broenink", "links": [], "source": "MSc thesis 023RAM2015"
+  },
+  {
+    "slug": "rob-kers", "name": "Rob Kers", "role": "BSc student", "years": "2015", "place": "ram", "topic": "Head-controlled endoscope",
+    "title": "Head mounted control system for robotic assisted thoracoscopic surgery",
+    "card": "Let a surgeon steer the endoscope by moving their head.",
+    "body": ["In keyhole surgery an assistant usually holds the camera. Rob made a system where the surgeon wears a headset and steers the camera by looking around, with a foot switch to turn it on and off.", "We worked on it with heart surgeon Massimo Mariani, and Rob and I went to see one of the operations it was meant for."],
+    "figures": [
+      {"file": "rob-kers-1.jpg", "caption": "The idea: headset, foot switch and a steerable endoscope.", "alt": "Illustration of a mannequin surgeon with a headset beside an endoscopy trolley"},
+      {"file": "rob-kers-2.jpg", "caption": "The small camera robot Rob used for testing.", "alt": "Small two-axis robot made of servo motors"},
+      {"file": "rob-kers-3.jpg", "caption": "What you see in the headset.", "alt": "Round camera view on black with status text"}
+    ],
+    "with": "Massimo Mariani", "links": [], "source": "BSc thesis, 2015, and dissertation Fig. C.5"
+  },
+  {
+    "slug": "vincent-groenhuis", "name": "Vincent Groenhuis", "role": "MSc student, Embedded Systems", "years": "2014", "place": "ram", "topic": "MRI-guided breast biopsy",
+    "title": "Improving accuracy and efficiency in MRI-navigated breast biopsy",
+    "card": "Built a 3D-printed biopsy robot driven by air.",
+    "body": ["Vincent built a six-legged robot from plastic parts and air-driven steppers that lines up a biopsy needle inside an MRI scanner. I was one of his supervisors, though the work and the ideas were very much his own.", "He stayed for a PhD, and we kept working next to each other on MURAB and on student projects."],
+    "figures": [
+      {"file": "vincent-groenhuis-1.jpg", "caption": "The biopsy robot.", "alt": "White printed robot with many blue air hoses"},
+      {"file": "vincent-groenhuis-2.jpg", "caption": "One of the air-driven steppers.", "alt": "Clear acrylic motor with blue hoses"},
+      {"file": "vincent-groenhuis-3.jpg", "caption": "A printed ball joint.", "alt": "Close-up of an amber printed ball joint"}
+    ],
+    "with": "Stefano Stramigioli, Vanessa Magnanimo, Guus Vrooijink and Abe van der Werf", "links": [], "source": "MSc thesis, November 2014"
+  },
+  {
+    "slug": "djarek-van-den-hoogen", "name": "Djarek van den Hoogen", "role": "MSc student", "years": "2012 to 2013", "place": "tue", "topic": "McRobot",
+    "title": "Conceptual Mechanism Design and Kinematic Analysis of an MRI Compatible Surgery Robot",
+    "card": "Designed a small robot that sits on the patient inside the scanner.",
+    "body": ["There is very little room between a patient and the wall of an MRI scanner. Djarek designed a McRobot that fits there: three flexible legs that follow the body, and three ropes that tilt the needle.", "Because it sits on the patient, it moves along when they breathe."],
+    "figures": [
+      {"file": "djarek-van-den-hoogen-1.jpg", "caption": "The robot on a patient's chest.", "alt": "CAD view of a three-legged robot on a blue torso"},
+      {"file": "djarek-van-den-hoogen-2.jpg", "caption": "The complete design, with the three ropes.", "alt": "CAD view of a tripod robot with ropes"},
+      {"file": "djarek-van-den-hoogen-3.jpg", "caption": "The flexible base.", "alt": "CAD view of a three-legged base"}
+    ],
+    "with": "Maarten Steinbuch and René van de Molengraft", "links": [], "source": "MSc thesis CST 2013.105"
+  },
+  {
+    "slug": "jeroen-graafmans", "name": "Jeroen Graafmans", "role": "MSc student", "years": "2012 to 2013", "place": "tue", "topic": "McRobot",
+    "title": "Conceptual design and modeling of end-effector for McRobot MRI compatible robot for minimally invasive interventions and therapy: tool feeding mechanism and force-feedback",
+    "card": "Designed the part of McRobot that pushes, turns and feels the needle.",
+    "body": ["While Djarek worked on the robot itself, Jeroen designed the part that holds the needle. It pushes the needle in, can keep turning it, and measures the forces on it.", "The force sensor is one piece that bends slightly. The movement is read with light, so nothing electrical has to go into the scanner."],
+    "figures": [
+      {"file": "jeroen-graafmans-1.jpg", "caption": "Simulation of the force sensor under load.", "alt": "Green and red finite element model of a ring with a hub"},
+      {"file": "jeroen-graafmans-2.jpg", "caption": "The force sensor, with its six measuring points.", "alt": "CAD view of a ring-shaped sensor with numbered flexures"},
+      {"file": "jeroen-graafmans-3.jpg", "caption": "One of the bending elements.", "alt": "Coloured finite element model of a flexure"}
+    ],
+    "with": "Maarten Steinbuch, René van de Molengraft and Nick Rosielle", "links": [], "source": "MSc thesis CST 2013.106"
+  },
+  {
+    "slug": "siamak-hajizadeh-farkoush", "name": "Siamak Hajizadeh Farkoush", "role": "Fellow researcher", "years": "2007 to 2009", "place": "aut", "topic": "The first McRobot",
+    "title": "Mechanism design of a patient-mounted MRI compatible robot (McRobot)",
+    "card": "Designed and built the very first McRobot with me in Tehran.",
+    "body": ["Siamak and I designed and built the first McRobot in Mostafa Rostami's lab. It was made of plastic, sat on the patient, and was moved by cables so that the motors could stay away from the magnet.", "We presented it at the ISB congress in Cape Town in 2009 and have a patent on it together."],
+    "figures": [
+      {"file": "siamak-hajizadeh-farkoush-1.jpg", "caption": "The first prototype.", "alt": "Black, white and clear plastic robot frame"},
+      {"file": "siamak-hajizadeh-farkoush-2.jpg", "caption": "Trying it on.", "alt": "The robot frame lying on a person's stomach"}
+    ],
+    "with": "Mostafa Rostami", "links": [], "source": "Dissertation Fig. A.1 and ISB papers"
+  },
+  {
+    "slug": "amirhossein-salimi", "name": "Amirhossein Salimi", "role": "Fellow researcher", "years": "2007 to 2009", "place": "aut", "topic": "The first McRobot",
+    "title": "Mechanism design of a patient-mounted MRI compatible robot (McRobot)",
+    "card": "Worked out the geometry that keeps the needle turning around one point.",
+    "body": ["A needle robot should tilt the needle without moving the point where it enters the skin. Amirhossein and I worked out the ring and slide that do that in the first McRobot.", "He is a co-author of the 2009 paper and a co-inventor on the patent."],
+    "figures": [
+      {"file": "amirhossein-salimi-1.jpg", "caption": "The geometry of the first design.", "alt": "CAD view of a ring and slide with angles marked"},
+      {"file": "amirhossein-salimi-2.jpg", "caption": "The same design from above.", "alt": "Top view of a ring with a slide across it"}
+    ],
+    "with": "Mostafa Rostami", "links": [], "source": "Dissertation Fig. A.2"
+  },
+  {
+    "slug": "hashem-yousefi", "name": "Hashem Yousefi", "role": "Fellow researcher", "years": "2008 to 2010", "place": "aut", "topic": "Needles and soft tissue",
+    "title": "Dynamic modelling of McRobot and needle insertion into soft tissue",
+    "card": "Measured and modelled what happens when a needle goes into soft tissue.",
+    "body": ["To steer a needle well you need to know how tissue pushes back. Hashem and I measured that force on real tissue and wrote several papers about it, and about how McRobot moves."],
+    "figures": [
+      {"file": "hashem-yousefi-1.jpg", "caption": "The insertion test in the lab in Tehran.", "alt": "Test machine above a tissue sample on a metal table"},
+      {"file": "hashem-yousefi-2.svg", "caption": "A measured insertion, redrawn. The big drop is where the needle breaks through.", "alt": "Line graph of force against displacement with a sharp drop"}
+    ],
+    "with": "Mostafa Rostami", "links": [], "source": "Curve traced from Fig. 2 of the ICBME 2010 needle paper"
+  },
+  {
+    "slug": "mohammad-hossein-salimi", "name": "Mohammad Hossein Salimi", "role": "Fellow researcher", "years": "2009 to 2011", "place": "aut", "topic": "Injection robot",
+    "title": "Radio Drug Injection Robot",
+    "card": "Led the design of a robot that injects radioactive drugs, so that staff don't have to.",
+    "body": ["Staff who inject radioactive drugs get a small dose every time. Mohammad Hossein's idea was a robot that does the injection from behind a shield.", "I was one of the co-inventors on the patent, which was registered in Iran in 2011."],
+    "figures": [
+      {"file": "mohammad-hossein-salimi-1.svg", "caption": "The idea in one picture.", "alt": "Drawing of an operator panel and a powered syringe separated by a shield"}
+    ],
+    "with": "Mostafa Rostami and Hosseinali Ramezanpour Chari", "links": [], "source": "Drawn for this site from the patent title"
+  },
+  {
+    "slug": "hosseinali-ramezanpour-chari", "name": "Hosseinali Ramezanpour Chari", "role": "Fellow researcher", "years": "2009 to 2011", "place": "aut", "topic": "Needles and soft tissue",
+    "title": "Applications of needle insertion with rotating capability in manipulator",
+    "card": "Studied what changes when you rotate a needle while pushing it in.",
+    "body": ["If you rotate a needle while pushing it in, it goes in more easily and bends the tissue less. Hosseinali and I looked at how a robot could make use of that, and wrote about it with Hashem Yousefi in 2010.", "We are also co-inventors on the injection robot."],
+    "figures": [
+      {"file": "hosseinali-ramezanpour-chari-1.svg", "caption": "Turning and pushing at the same time.", "alt": "Drawing of a needle above soft tissue with arrows for rotation and insertion"}
+    ],
+    "with": "Mostafa Rostami and Hashem Yousefi", "links": [], "source": "Drawn for this site"
+  },
+  {
+    "slug": "yasaman-ganji", "name": "Yasaman Ganji", "role": "Fellow researcher", "years": "2009 to 2010", "place": "aut", "topic": "Needles and soft tissue",
+    "title": "Primary design of MRI compatible needle for the purpose of soft tissue insertion",
+    "card": "Worked on a biopsy needle that doesn't spoil the MRI image.",
+    "body": ["A normal steel needle leaves a dark smear in an MRI image, right where you want to look. Yasaman, Hashem Yousefi and I looked at other materials and tip shapes, and at how thin a needle can be before it bends."],
+    "figures": [
+      {"file": "yasaman-ganji-1.jpg", "caption": "The needle tip, re-rendered from our original model.", "alt": "Needle with an outer tube and a bevelled inner tip"}
+    ],
+    "with": "Mostafa Rostami and Hashem Yousefi", "links": [{"label": "Paper", "url": "https://doi.org/10.1109/icbme.2010.5705002"}], "source": "ICBME 2010 paper, Fig. 3"
+  },
+  {
+    "slug": "maida-ranjbar", "name": "Maida Ranjbar", "role": "MSc student", "years": "2009 to 2011", "place": "aut", "topic": "Markers for MRI",
+    "title": "Material selection and marker detection in MR images of an MRI-compatible robot",
+    "card": "Made markers that show the scanner where the robot is.",
+    "body": ["A good MRI robot is invisible in the image, which means you can't see where it is either. Maida tested materials for small markers that do show up, and wrote software that finds them in the scan.", "She presented the work at the ISB congress in Brussels in 2011."],
+    "figures": [
+      {"file": "maida-ranjbar-1.jpg", "caption": "Finding the two markers on the skin, step by step.", "alt": "Four MRI slices, from the raw scan to black and white"},
+      {"file": "maida-ranjbar-2.jpg", "caption": "Three markers in an MRI scan.", "alt": "Three bright dots on black"}
+    ],
+    "with": "Mostafa Rostami", "links": [], "source": "ISB 2011 paper, Figs. 1 to 3"
+  }
+]
