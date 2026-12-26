@@ -17,7 +17,7 @@
     "card": "Designed and built the mechanics of PneuARMM, our MRI-guided robot arm for lung procedures.",
     "body": ["We hired Morteza for PneuARMM, a robot arm that positions a needle for lung procedures inside an MRI scanner. He designed and built the mechanics: the parallelogram arm, the joints and the mounting.", "He is also a co-author of our PneuAct-II paper."],
     "figures": [
-      {"file": "morteza-mojarradi-1.jpg", "caption": "The first PneuARMM prototype on the bench.", "alt": "Acrylic robot arm prototype with air hoses on a desk"},
+      {"file": "morteza-mojarradi-1.jpg", "caption": "The first PneuARMM prototype.", "alt": "Clear acrylic robot arm with black joints and air hoses"},
       {"file": "morteza-mojarradi-2.jpg", "caption": "The mechanical design, with the needle guide on the left.", "alt": "CAD view of the PneuARMM arm on its base plate"}
     ],
     "links": [{"label": "PneuAct-II paper", "url": "https://doi.org/10.1109/lra.2020.2974652"}], "source": "PneuARMM project files and dissertation appendix"
@@ -41,7 +41,8 @@
     "body": ["Air motors like PneuAct depend on printed parts sliding over each other. Roeland worked on round sliding joints and on how the print direction and the layer lines change the way they move.", "It followed on from my own friction study of printed surfaces."],
     "figures": [
       {"file": "roeland-heeres-1.jpg", "caption": "A printed surface under the microscope, from the friction study behind this project.", "alt": "Ridged surface shown half as a colour height map and half in grey"},
-      {"file": "roeland-heeres-2.jpg", "caption": "Cylinders printed in different materials.", "alt": "Six small printed cylinder blocks in white, black, green and clear plastic"}
+      {"file": "roeland-heeres-2.jpg", "caption": "Cylinders printed in different materials.", "alt": "Six small printed cylinder blocks in white, black, green and clear plastic"},
+      {"file": "roeland-heeres-3.jpg", "caption": "Inside PneuAct. The two printed pistons slide up and down in the housing.", "alt": "Clear motor housing with two teal pistons around a copper-coloured crank"}
     ],
     "links": [{"label": "Friction paper", "url": "https://doi.org/10.1108/rpj-06-2019-0171"}], "source": "Rapid Prototyping Journal 2020 and dissertation"
   },
@@ -198,7 +199,7 @@
     "figures": [
       {"file": "dinah-kleiboer-1.jpg", "caption": "The McRobot 3.2 prototype.", "alt": "White 3D-printed robot with a needle and a ring base"},
       {"file": "dinah-kleiboer-2.jpg", "caption": "The final design, with a larger range of motion.", "alt": "CAD view of the robot with two motors and a needle holder"},
-      {"file": "dinah-kleiboer-3.jpg", "caption": "The first working setup, with valves and controller.", "alt": "Printed robot in sunlight beside valves and a breadboard"}
+      {"file": "dinah-kleiboer-3.jpg", "caption": "The first working setup, with valves and controller.", "alt": "Printed robot in front of valves and a breadboard"}
     ],
     "with": "Dannis Brouwer", "links": [], "source": "BSc thesis 010RAM2016 and dissertation Fig. C.4"
   },
@@ -230,7 +231,7 @@
     "card": "Built the first McRobot with air motors instead of cables.",
     "body": ["Earlier versions of McRobot were pulled by long cables. With Xiaolong we changed to air. He designed and printed MotoP, a small motor that takes one step for every pulse of air, and built McRobot 3.1 around it.", "We put it in an MRI scanner in Hengelo and it did not show up in the images, which is exactly what you want. This is where my work on air motors started."],
     "figures": [
-      {"file": "xiaolong-zhi-1.jpg", "caption": "McRobot 3.1.", "alt": "White and black three-legged robot with orange diaphragms on black cloth"},
+      {"file": "xiaolong-zhi-1.jpg", "caption": "McRobot 3.1.", "alt": "White and black three-legged robot with orange diaphragms"},
       {"file": "xiaolong-zhi-2.jpg", "caption": "MotoP, the printed air motor.", "alt": "Close-up of a translucent printed motor"},
       {"file": "xiaolong-zhi-3.jpg", "caption": "The MRI test. You can see the hands holding the robot, but not the robot.", "alt": "Colour MRI rendering of a torso with labels pointing to two hands"}
     ],
@@ -266,7 +267,7 @@
     "card": "Designed a small robot that sits on the patient inside the scanner.",
     "body": ["There is very little room between a patient and the wall of an MRI scanner. Djarek designed a McRobot that fits there: three flexible legs that follow the body, and three ropes that tilt the needle.", "Because it sits on the patient, it moves along when they breathe."],
     "figures": [
-      {"file": "djarek-van-den-hoogen-1.jpg", "caption": "The robot on a patient's chest.", "alt": "CAD view of a three-legged robot on a blue torso"},
+      {"file": "djarek-van-den-hoogen-1.jpg", "caption": "The robot on a patient's chest.", "alt": "Three-legged robot on the chest of a mannequin"},
       {"file": "djarek-van-den-hoogen-2.jpg", "caption": "The complete design, with the three ropes.", "alt": "CAD view of a tripod robot with ropes"},
       {"file": "djarek-van-den-hoogen-3.jpg", "caption": "The flexible base.", "alt": "CAD view of a three-legged base"}
     ],
@@ -279,7 +280,7 @@
     "body": ["While Djarek worked on the robot itself, Jeroen designed the part that holds the needle. It pushes the needle in, can keep turning it, and measures the forces on it.", "The force sensor is one piece that bends slightly. The movement is read with light, so nothing electrical has to go into the scanner."],
     "figures": [
       {"file": "jeroen-graafmans-1.jpg", "caption": "Simulation of the force sensor under load.", "alt": "Green and red finite element model of a ring with a hub"},
-      {"file": "jeroen-graafmans-2.jpg", "caption": "The force sensor, with its six measuring points.", "alt": "CAD view of a ring-shaped sensor with numbered flexures"},
+      {"file": "jeroen-graafmans-2.jpg", "caption": "The force sensor, with its six measuring points.", "alt": "CAD view of a ring-shaped sensor with six flexures"},
       {"file": "jeroen-graafmans-3.jpg", "caption": "One of the bending elements.", "alt": "Coloured finite element model of a flexure"}
     ],
     "with": "Maarten Steinbuch, René van de Molengraft and Nick Rosielle", "links": [], "source": "MSc thesis CST 2013.106"
@@ -301,7 +302,7 @@
     "card": "Worked out the geometry that keeps the needle turning around one point.",
     "body": ["A needle robot should tilt the needle without moving the point where it enters the skin. Amirhossein and I worked out the ring and slide that do that in the first McRobot.", "He is a co-author of the 2009 paper and a co-inventor on the patent."],
     "figures": [
-      {"file": "amirhossein-salimi-1.jpg", "caption": "The geometry of the first design.", "alt": "CAD view of a ring and slide with angles marked"},
+      {"file": "amirhossein-salimi-1.jpg", "caption": "The geometry of the first design.", "alt": "CAD view of a ring with a slide and a tilted needle holder"},
       {"file": "amirhossein-salimi-2.jpg", "caption": "The same design from above.", "alt": "Top view of a ring with a slide across it"}
     ],
     "with": "Mostafa Rostami", "links": [], "source": "Dissertation Fig. A.2"
@@ -323,7 +324,7 @@
     "card": "Led the design of a robot that injects radioactive drugs, so that staff don't have to.",
     "body": ["Staff who inject radioactive drugs get a small dose every time. Mohammad Hossein's idea was a robot that does the injection from behind a shield.", "I was one of the co-inventors on the patent, which was registered in Iran in 2011."],
     "figures": [
-      {"file": "mohammad-hossein-salimi-1.svg", "caption": "The idea in one picture.", "alt": "Drawing of an operator panel and a powered syringe separated by a shield"}
+      {"file": "mohammad-hossein-salimi-1.jpg", "caption": "The idea: controls on one side of a shield, a powered syringe on the other.", "alt": "Illustration of a control panel, a glass shield and a syringe on a motor slide"}
     ],
     "with": "Mostafa Rostami and Hosseinali Ramezanpour Chari", "links": [], "source": "Drawn for this site from the patent title"
   },
@@ -333,7 +334,7 @@
     "card": "Studied what changes when you rotate a needle while pushing it in.",
     "body": ["If you rotate a needle while pushing it in, it goes in more easily and bends the tissue less. Hosseinali and I looked at how a robot could make use of that, and wrote about it with Hashem Yousefi in 2010.", "We are also co-inventors on the injection robot."],
     "figures": [
-      {"file": "hosseinali-ramezanpour-chari-1.svg", "caption": "Turning and pushing at the same time.", "alt": "Drawing of a needle above soft tissue with arrows for rotation and insertion"}
+      {"file": "hosseinali-ramezanpour-chari-1.jpg", "caption": "Turning and pushing at the same time.", "alt": "Illustration of a needle in a clear block with arrows for rotation and insertion"}
     ],
     "with": "Mostafa Rostami and Hashem Yousefi", "links": [], "source": "Drawn for this site"
   },

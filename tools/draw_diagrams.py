@@ -126,11 +126,17 @@ def force_curve():
 
 FIGURES = {
     "tomas-johannink-1": decision_model,
-    "hosseinali-ramezanpour-chari-1": rotating_needle,
-    "mohammad-hossein-salimi-1": shielded_injection,
     "hashem-yousefi-2": force_curve,
+}
+
+# sketches for illustrations, kept with the originals
+SKETCHES = {
+    "hosseinali-ramezanpour-chari-1-sketch": rotating_needle,
+    "mohammad-hossein-salimi-1-sketch": shielded_injection,
 }
 
 if __name__ == "__main__":
     for name, draw in FIGURES.items():
         (OUT / f"{name}.svg").write_text(draw(), encoding="utf-8", newline="\n")
+    for name, draw in SKETCHES.items():
+        (ROOT / "_masters" / f"{name}.svg").write_text(draw(), encoding="utf-8", newline="\n")

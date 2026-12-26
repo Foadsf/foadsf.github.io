@@ -207,7 +207,7 @@ def hub(people):
       <div class="container">
         <div class="page-intro">
           <h1>People I've worked with</h1>
-          <p>{e(text)} Some I supervised, some worked beside me. These pages are about what they made.</p>
+          <p>{e(text)} Some I supervised, some worked beside me. These pages are about what they made. Most pictures come from their theses, cleaned up or re-rendered for this site.</p>
         </div>
         <div class="filter-bar" role="group" aria-label="Filter by place">{buttons}</div>
         <div class="collab-grid" id="collabGrid">
